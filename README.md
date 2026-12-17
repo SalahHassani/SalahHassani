@@ -8,6 +8,7 @@
 <a href="https://www.linkedin.com/in/salah-uddin-539147256"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.researchgate.net/profile/Salah-Uddin-38"><img src="https://img.shields.io/badge/ResearchGate-Thesis-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
 <a href="https://schengen-routes.vercel.app"><img src="https://img.shields.io/badge/SchengeN_Routes-Live-1F6FEB?style=for-the-badge" alt="SchengeN Routes" /></a>
+<a href="https://leetcode.com/u/SHassani/"><img src="https://img.shields.io/badge/LeetCode-SHassani-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 
 <img src="https://img.shields.io/badge/📍_Berlin,_Germany-555555?style=flat-square" alt="Berlin, Germany" />
 <img src="https://img.shields.io/badge/Open_to-Working_student_%26_internship_roles-2EA44F?style=flat-square" alt="Open to working-student and internship roles" />
@@ -117,6 +118,9 @@ Algorithms, databases, operating systems, AI, machine learning, cryptography
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=SalahHassani&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+<a href="https://leetcode.com/u/SHassani/"><img height="195" src="https://raw.githubusercontent.com/SalahHassani/SalahHassani/output/leetcode.svg" alt="LeetCode stats" /></a>
+
+<a href="https://leetcode.com/u/SHassani/"><img width="100%" src="https://raw.githubusercontent.com/SalahHassani/SalahHassani/output/leetcode-heatmap.svg" alt="LeetCode submissions in the past year" /></a>
 
 <br /><br />
 
@@ -225,16 +229,7 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
@@ -295,6 +290,6 @@ _Updated automatically on 2026-12-17._
 
 <div align="center">
 
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/salah-uddin-539147256) · [Portfolio](https://salahhassani.github.io/MyPortfolio/) · [ResearchGate](https://www.researchgate.net/profile/Salah-Uddin-38) · [SchengeN Routes](https://schengen-routes.vercel.app)
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/salah-uddin-539147256) · [LeetCode](https://leetcode.com/u/SHassani/) · [Portfolio](https://salahhassani.github.io/MyPortfolio/) · [ResearchGate](https://www.researchgate.net/profile/Salah-Uddin-38) · [SchengeN Routes](https://schengen-routes.vercel.app)
 
 </div>
