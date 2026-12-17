@@ -27,6 +27,28 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 
 ---
 
+## 🚧 Currently building
+
+> [!IMPORTANT]
+> ### 🧠 Memory Engine: a private, local-first digital twin
+> *Talk to it for 5 minutes a day. It remembers, it learns, it grows, and it never leaves your computer.*
+>
+> A desktop app that you write and talk to every day. It remembers your life, learns how you talk and becomes a little more "you" over time. Everything stays on your own machine, encrypted.
+>
+> - 🔐 **Privacy first:** encrypted database and media vault, localhost-only server, redaction of personal data before any AI call, and a log of everything that was sent
+> - 🎙️ **Local AI:** Whisper speech-to-text, local embeddings for meaning-based search, and Ollama models for training data
+> - 🧩 **Memory you control:** facts are only suggested until you confirm them, with full history
+> - 📊 **Twin dataset:** your entries become reviewed training examples in your own words, scored by a blind "Twin Test"
+> - 🖥️ **Desktop app** with a timeline, weekly insights, a file organizer and a security guard
+>
+> ![Status](https://img.shields.io/badge/Status-v0.6_·_Phase_6_of_8-8957E5?style=flat-square)
+> ![Next](https://img.shields.io/badge/Next-Fine--tuning_my_own_model-F2C94C?style=flat-square)
+> ![Repo](https://img.shields.io/badge/Repo-Private_for_now-555555?style=flat-square)
+>
+> **Stack:** Python · FastAPI · SQLCipher · faster-whisper · sentence-transformers · Ollama · Claude API · TypeScript frontend · Tauri
+
+---
+
 ## 🎓 Education
 
 <table>
@@ -133,16 +155,7 @@ Algorithms, databases, operating systems, AI, machine learning, cryptography
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
