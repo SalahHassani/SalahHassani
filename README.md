@@ -155,16 +155,7 @@ Algorithms, databases, operating systems, AI, machine learning, cryptography
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
@@ -213,6 +204,8 @@ _Updated automatically on 2026-12-17._
 
 ## 🗣️ Languages
 
+![Brahui](https://img.shields.io/badge/Brahui-Mother_tongue-8957E5?style=flat-square)
+![Urdu](https://img.shields.io/badge/Urdu-National_language-1F6FEB?style=flat-square)
 ![English](https://img.shields.io/badge/English-Full_professional-2EA44F?style=flat-square)
 ![German](https://img.shields.io/badge/German-Elementary_(learning)-F2C94C?style=flat-square)
 
