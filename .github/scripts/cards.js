@@ -88,6 +88,129 @@ ${legend}
 </svg>`;
 }
 
+
+// ---------- LeetCode ----------
+const LC_USER = 'SHassani';
+const DIFF = { Easy: '#00B8A3', Medium: '#FFC01E', Hard: '#EF4743' };
+
+async function fetchLeetCode() {
+  const query = `query($u: String!) {
+    allQuestionsCount { difficulty count }
+    matchedUser(username: $u) {
+      profile { ranking }
+      submitStatsGlobal { acSubmissionNum { difficulty count } }
+      userCalendar { streak totalActiveDays submissionCalendar }
+    }
+    userContestRanking(username: $u) { rating attendedContestsCount topPercentage }
+  }`;
+  const res = await fetch('https://leetcode.com/graphql', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Referer: `https://leetcode.com/u/${LC_USER}/`,
+      'User-Agent': 'Mozilla/5.0 (profile-readme-card)',
+    },
+    body: JSON.stringify({ query, variables: { u: LC_USER } }),
+  });
+  if (!res.ok) throw new Error(`LeetCode HTTP ${res.status}`);
+  const json = await res.json();
+  if (!json.data || !json.data.matchedUser) throw new Error('LeetCode user not found');
+  return json.data;
+}
+
+function leetcodeCard(d) {
+  const totals = Object.fromEntries(d.allQuestionsCount.map((q) => [q.difficulty, q.count]));
+  const solved = Object.fromEntries(d.matchedUser.submitStatsGlobal.acSubmissionNum.map((q) => [q.difficulty, q.count]));
+  const all = solved.All || 0;
+  const allTotal = totals.All || 1;
+  const ranking = d.matchedUser.profile.ranking;
+  const contest = d.userContestRanking;
+  const cal = d.matchedUser.userCalendar || {};
+
+  const r = 40;
+  const c = 2 * Math.PI * r;
+  const frac = Math.max(0.02, all / allTotal);
+  const bars = ['Easy', 'Medium', 'Hard']
+    .map((k, i) => {
+      const n = solved[k] || 0;
+      const t = totals[k] || 1;
+      const y = 62 + i * 34;
+      const w = Math.max(2, (n / t) * 200);
+      return `<g transform="translate(165,${y})">
+  <text style="${FONT};font-weight:600;font-size:12px" fill="${DIFF[k]}">${k}</text>
+  <text x="200" text-anchor="end" style="${FONT};font-size:12px" fill="${TEXT}"><tspan font-weight="700">${n}</tspan> / ${t}</text>
+  <rect y="7" width="200" height="6" rx="3" fill="${DIFF[k]}" fill-opacity=".2"/>
+  <rect y="7" width="${w.toFixed(1)}" height="6" rx="3" fill="${DIFF[k]}"/>
+</g>`;
+    })
+    .join('\n');
+  const facts = [
+    ranking ? `Rank ${Number(ranking).toLocaleString('en-US')}` : null,
+    contest && contest.attendedContestsCount ? `Contest rating ${Math.round(contest.rating)}` : null,
+    cal.totalActiveDays ? `${cal.totalActiveDays} active days` : null,
+    cal.streak ? `Max streak ${cal.streak}` : null,
+  ].filter(Boolean).join('  ·  ');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195">
+<style>
+  .ring{stroke-dasharray:${c.toFixed(1)};stroke-dashoffset:${c.toFixed(1)};animation:fill 1.2s ease-out forwards}
+  @keyframes fill{to{stroke-dashoffset:${(c * (1 - frac)).toFixed(1)}}}
+</style>
+<rect x="0.5" y="0.5" rx="4.5" width="466" height="194" fill="#FFFEFE" stroke="#E4E2E2"/>
+<text x="25" y="35" style="${FONT};font-weight:600;font-size:18px" fill="${TITLE}">LeetCode</text>
+<text x="442" y="35" text-anchor="end" style="${FONT};font-size:12px" fill="#8B949E">@${LC_USER}</text>
+<g transform="translate(80,110)">
+  <circle r="${r}" fill="none" stroke="#FFA116" stroke-opacity=".2" stroke-width="6"/>
+  <circle class="ring" r="${r}" fill="none" stroke="#FFA116" stroke-width="6" stroke-linecap="round" transform="rotate(-90)"/>
+  <text text-anchor="middle" y="6" style="${FONT};font-weight:800;font-size:22px" fill="${TEXT}">${all}</text>
+  <text text-anchor="middle" y="62" style="${FONT};font-weight:500;font-size:11px" fill="${TEXT}">problems solved</text>
+</g>
+${bars}
+<text x="165" y="178" style="${FONT};font-size:11px" fill="#8B949E">${esc(facts)}</text>
+</svg>`;
+}
+
+function leetcodeHeatmap(d) {
+  const raw = (d.matchedUser.userCalendar || {}).submissionCalendar || '{}';
+  const byDay = {};
+  for (const [ts, n] of Object.entries(JSON.parse(raw))) {
+    byDay[new Date(Number(ts) * 1000).toISOString().slice(0, 10)] = n;
+  }
+  const today = new Date();
+  today.setUTCHours(0, 0, 0, 0);
+  const start = new Date(today);
+  start.setUTCDate(start.getUTCDate() - 364 - start.getUTCDay());
+  const cells = [];
+  let total = 0;
+  for (let i = 0, day = new Date(start); day <= today; i++, day.setUTCDate(day.getUTCDate() + 1)) {
+    const n = byDay[day.toISOString().slice(0, 10)] || 0;
+    total += n;
+    const color = n === 0 ? '#EBEDF0' : n < 2 ? '#FFE3B3' : n < 4 ? '#FFC46B' : n < 7 ? '#FFA116' : '#D97706';
+    cells.push(`<rect x="${Math.floor(i / 7) * 14}" y="${(i % 7) * 14}" width="11" height="11" rx="2" fill="${color}"><title>${day.toISOString().slice(0, 10)}: ${n}</title></rect>`);
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150">
+<rect x="0.5" y="0.5" rx="4.5" width="799" height="149" fill="#FFFEFE" stroke="#E4E2E2"/>
+<text x="25" y="30" style="${FONT};font-weight:600;font-size:14px" fill="${TEXT}">${total} LeetCode submissions in the past year</text>
+<g transform="translate(25,42)">${cells.join('')}</g>
+</svg>`;
+}
+
+async function writeLeetCode(github, context) {
+  try {
+    const d = await fetchLeetCode();
+    fs.writeFileSync('dist/leetcode.svg', leetcodeCard(d));
+    fs.writeFileSync('dist/leetcode-heatmap.svg', leetcodeHeatmap(d));
+  } catch (err) {
+    // Keep yesterday's cards if LeetCode can't be reached today.
+    console.log(`LeetCode skipped: ${err.message}`);
+    for (const f of ['leetcode.svg', 'leetcode-heatmap.svg']) {
+      try {
+        const { data } = await github.rest.repos.getContent({ owner: context.repo.owner, repo: context.repo.repo, path: f, ref: 'output' });
+        fs.writeFileSync(`dist/${f}`, Buffer.from(data.content, 'base64'));
+      } catch (_) { /* nothing to keep yet */ }
+    }
+  }
+}
+
 module.exports = async ({ github, context }) => {
   const login = context.repo.owner;
   const year = new Date().getUTCFullYear();
@@ -136,4 +259,5 @@ module.exports = async ({ github, context }) => {
   const displayName = (u.name || login).split(' ').slice(0, 2).join(' ');
   fs.writeFileSync('dist/stats.svg', statsCard(displayName, rows, fmt(cc.contributionCalendar.totalContributions), `contributions ${year}`));
   fs.writeFileSync('dist/languages.svg', languagesCard(langs));
+  await writeLeetCode(github, context);
 };
