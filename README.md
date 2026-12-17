@@ -56,20 +56,40 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 <tr>
 <td width="50%" valign="top">
 
-### Freie Universität Berlin
-**MSc Data Science** · Sep 2026 – present
+<h3>🏛️ Freie Universität Berlin</h3>
 
-Statistical learning, machine learning, deep learning and AI, with a focus on research-oriented problem solving.
+**Master of Science · Data Science**
+
+<img src="https://img.shields.io/badge/In_progress-2EA44F?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/Sep_2026_–_present-555555?style=flat-square" alt="Sep 2026 – present" /> <img src="https://img.shields.io/badge/📍_Berlin,_Germany-6E7781?style=flat-square" alt="📍 Berlin, Germany" />
+
+Data-driven methods, statistical learning, machine learning and AI, with a focus on research-oriented problem solving.
+
+**Focus areas**<br />
+<img src="https://img.shields.io/badge/Statistical_Learning-004659?style=flat-square" alt="Statistical Learning" /> <img src="https://img.shields.io/badge/Machine_Learning-004659?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Deep_Learning-004659?style=flat-square" alt="Deep Learning" /> <img src="https://img.shields.io/badge/Computer_Vision-004659?style=flat-square" alt="Computer Vision" /> <img src="https://img.shields.io/badge/Artificial_Intelligence-004659?style=flat-square" alt="Artificial Intelligence" />
+
+**During my master's**
+- 🥇 1st place, TU Berlin Machine Learning Hackathon (Dec 2026)
+- 🔬 Research Engineer at QuantSingularity, alongside my studies
+- 🧠 Building Memory Engine, a local-first AI app
 
 </td>
 <td width="50%" valign="top">
 
-### Eötvös Loránd University (ELTE), Budapest
-**BSc Computer Science** · Sep 2022 – Aug 2025
+<h3>🏛️ Eötvös Loránd University (ELTE)</h3>
 
-🎓 Stipendium Hungaricum scholar<br />
-📄 Thesis: comic generation with Stable Diffusion ([code](https://github.com/SalahHassani/THESIS_PROJECT) · [ResearchGate](https://www.researchgate.net/profile/Salah-Uddin-38))<br />
-Algorithms, databases, operating systems, AI, machine learning, cryptography
+**Bachelor of Science · Computer Science**
+
+<img src="https://img.shields.io/badge/Graduated-1F6FEB?style=flat-square" alt="Graduated" /> <img src="https://img.shields.io/badge/Sep_2022_–_Aug_2025-555555?style=flat-square" alt="Sep 2022 – Aug 2025" /> <img src="https://img.shields.io/badge/📍_Budapest,_Hungary-6E7781?style=flat-square" alt="📍 Budapest, Hungary" />
+
+A broad foundation in computer science and mathematics, from theory to systems and modern AI.
+
+**Coursework**<br />
+<img src="https://img.shields.io/badge/Algorithms_%26_Data_Structures-1F3A68?style=flat-square" alt="Algorithms & Data Structures" /> <img src="https://img.shields.io/badge/Linear_Algebra-1F3A68?style=flat-square" alt="Linear Algebra" /> <img src="https://img.shields.io/badge/Probability-1F3A68?style=flat-square" alt="Probability" /> <img src="https://img.shields.io/badge/Discrete_Math-1F3A68?style=flat-square" alt="Discrete Math" /> <img src="https://img.shields.io/badge/OOP-1F3A68?style=flat-square" alt="OOP" /> <img src="https://img.shields.io/badge/Functional_Programming-1F3A68?style=flat-square" alt="Functional Programming" /> <img src="https://img.shields.io/badge/Databases-1F3A68?style=flat-square" alt="Databases" /> <img src="https://img.shields.io/badge/Operating_Systems-1F3A68?style=flat-square" alt="Operating Systems" /> <img src="https://img.shields.io/badge/Machine_Learning-1F3A68?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Cryptography-1F3A68?style=flat-square" alt="Cryptography" /> <img src="https://img.shields.io/badge/Networks-1F3A68?style=flat-square" alt="Networks" />
+
+**Highlights**
+- 🎓 Stipendium Hungaricum scholar (Hungarian Government scholarship)
+- 📄 Thesis: consistent comic generation with Stable Diffusion · [code](https://github.com/SalahHassani/THESIS_PROJECT) · [ResearchGate](https://www.researchgate.net/profile/Salah-Uddin-38)
+- 🌍 Represented Hungary in the Erasmus+ youth project "Debatable me" (Romania)
 
 </td>
 </tr>
@@ -229,16 +249,7 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
