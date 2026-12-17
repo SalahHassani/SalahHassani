@@ -56,7 +56,16 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 ### Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-_This list updates itself every day._
+| Repository | Description | Language | Last update |
+|---|---|---|---|
+| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
+| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
+| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
+| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
+| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
+| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
+
+_Updated automatically on 2026-12-17._
 <!-- RECENT_PROJECTS:END -->
 
 ---
