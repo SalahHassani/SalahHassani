@@ -16,13 +16,15 @@ const ICONS = {
   commit: 'M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z',
   pr: 'M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354Z',
   issue: 'M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z',
+  pulse: 'M6 2c.306 0 .582.187.696.471L10 10.731l1.304-3.26A.751.751 0 0 1 12 7h3.25a.75.75 0 0 1 0 1.5h-2.742l-1.812 4.528a.751.751 0 0 1-1.392 0L6 4.77 4.696 8.03A.75.75 0 0 1 4 8.5H.75a.75.75 0 0 1 0-1.5h2.742l1.812-4.529A.751.751 0 0 1 6 2Z',
+  github: 'M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z',
   repo: 'M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z',
 };
 
 function statsCard(name, rows, ringValue, ringLabel) {
   const lines = rows
     .map(([icon, label, value], i) => {
-      const y = 60 + i * 26;
+      const y = 66 + i * 27;
       return `<g transform="translate(25,${y})">
   <svg viewBox="0 0 16 16" width="16" height="16" y="-12"><path fill="${ICON}" d="${ICONS[icon]}"/></svg>
   <text x="25" style="${FONT};font-weight:600;font-size:14px" fill="${TEXT}">${esc(label)}</text>
@@ -30,7 +32,7 @@ function statsCard(name, rows, ringValue, ringLabel) {
 </g>`;
     })
     .join('\n');
-  const r = 40;
+  const r = 34;
   const c = 2 * Math.PI * r;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195">
 <style>
@@ -41,11 +43,12 @@ function statsCard(name, rows, ringValue, ringLabel) {
 <rect x="0.5" y="0.5" rx="4.5" width="466" height="99%" fill="#FFFEFE" stroke="#E4E2E2"/>
 <text x="25" y="35" style="${FONT};font-weight:600;font-size:18px" fill="${TITLE}">${esc(name)}'s GitHub Stats</text>
 ${lines}
-<g transform="translate(375,100)">
+<g transform="translate(375,104)">
   <circle r="${r}" fill="none" stroke="#8250DF" stroke-opacity=".2" stroke-width="6"/>
   <circle class="ring" r="${r}" fill="none" stroke="#8250DF" stroke-width="6" stroke-linecap="round" transform="rotate(-90)"/>
-  <text text-anchor="middle" y="4" style="${FONT};font-weight:800;font-size:22px" fill="${TEXT}">${esc(ringValue)}</text>
-  <text text-anchor="middle" y="22" style="${FONT};font-weight:500;font-size:10px" fill="${TEXT}">${esc(ringLabel)}</text>
+  <text text-anchor="middle" y="-46" style="${FONT};font-weight:800;font-size:20px" fill="${TEXT}">${esc(ringValue)}</text>
+  <svg viewBox="0 0 16 16" width="46" height="46" x="-23" y="-23"><path fill="#333333" d="${ICONS.github}"/></svg>
+  <text text-anchor="middle" y="56" style="${FONT};font-weight:500;font-size:11px" fill="${TEXT}">${esc(ringLabel)}</text>
 </g>
 </svg>`;
 }
