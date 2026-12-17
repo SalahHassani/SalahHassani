@@ -100,6 +100,7 @@ async function fetchLeetCode() {
       profile { ranking }
       submitStatsGlobal { acSubmissionNum { difficulty count } }
       userCalendar { streak totalActiveDays submissionCalendar }
+      badges { displayName creationDate }
     }
     userContestRanking(username: $u) { rating attendedContestsCount topPercentage }
   }`;
@@ -123,49 +124,79 @@ function leetcodeCard(d) {
   const solved = Object.fromEntries(d.matchedUser.submitStatsGlobal.acSubmissionNum.map((q) => [q.difficulty, q.count]));
   const all = solved.All || 0;
   const allTotal = totals.All || 1;
-  const ranking = d.matchedUser.profile.ranking;
-  const contest = d.userContestRanking;
+  const contest = d.userContestRanking && d.userContestRanking.attendedContestsCount ? d.userContestRanking : null;
+  const badges = (d.matchedUser.badges || []).slice().sort((a, b) => String(b.creationDate).localeCompare(String(a.creationDate)));
   const cal = d.matchedUser.userCalendar || {};
+  const ranking = d.matchedUser.profile.ranking;
 
-  const r = 40;
-  const c = 2 * Math.PI * r;
-  const frac = Math.max(0.02, all / allTotal);
-  const bars = ['Easy', 'Medium', 'Hard']
-    .map((k, i) => {
-      const n = solved[k] || 0;
-      const t = totals[k] || 1;
-      const y = 62 + i * 34;
-      const w = Math.max(2, (n / t) * 200);
-      return `<g transform="translate(165,${y})">
-  <text style="${FONT};font-weight:600;font-size:12px" fill="${DIFF[k]}">${k}</text>
-  <text x="200" text-anchor="end" style="${FONT};font-size:12px" fill="${TEXT}"><tspan font-weight="700">${n}</tspan> / ${t}</text>
-  <rect y="7" width="200" height="6" rx="3" fill="${DIFF[k]}" fill-opacity=".2"/>
-  <rect y="7" width="${w.toFixed(1)}" height="6" rx="3" fill="${DIFF[k]}"/>
-</g>`;
-    })
-    .join('\n');
+  const BG = '#1A1A1A', PANEL = '#282828', MUTED = '#9CA3AF', WHITE = '#EFF1F6';
+  const F = FONT;
+  const top = contest ? 112 : 0;
+  const H = top + 200;
+
+  // Ring: 270 degree arc split by difficulty
+  const R = 58, cx = 110, cy = top + 105;
+  const pt = (a) => [cx + R * Math.cos(a), cy + R * Math.sin(a)];
+  const arc = (a0, a1, color, w) => {
+    const [x0, y0] = pt(a0), [x1, y1] = pt(a1);
+    const large = a1 - a0 > Math.PI ? 1 : 0;
+    return `<path d="M${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 ${large} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round"/>`;
+  };
+  const A0 = Math.PI * 0.75, SPAN = Math.PI * 1.5, GAP = 0.06;
+  let segs = '', a = A0;
+  for (const k of ['Easy', 'Medium', 'Hard']) {
+    const share = (totals[k] || 0) / allTotal;
+    const s0 = a + GAP / 2, s1 = a + share * SPAN - GAP / 2;
+    segs += arc(s0, s1, DIFF[k] + '33', 5);
+    const done = (solved[k] || 0) / (totals[k] || 1);
+    if (solved[k]) segs += arc(s0, Math.max(s0 + 0.04, s0 + (s1 - s0) * done), DIFF[k], 5);
+    a += share * SPAN;
+  }
+
+  const boxes = ['Easy', 'Medium', 'Hard'].map((k, i) => {
+    const y = top + 30 + i * 52;
+    const label = k === 'Medium' ? 'Med.' : k;
+    return `<rect x="215" y="${y}" width="105" height="44" rx="8" fill="#333333"/>
+<text x="267.5" y="${y + 18}" text-anchor="middle" style="${F};font-weight:600;font-size:12px" fill="${DIFF[k]}">${label}</text>
+<text x="267.5" y="${y + 35}" text-anchor="middle" style="${F};font-weight:600;font-size:12px" fill="${WHITE}">${solved[k] || 0}/${totals[k] || 0}</text>`;
+  }).join('\n');
+
+  const badgeList = badges.slice(0, 3).map((b, i) => {
+    const x = 400 + i * 56;
+    return `<g transform="translate(${x},${top + 92})"><path d="M0 -22 L19 -11 L19 11 L0 22 L-19 11 L-19 -11 Z" fill="#3E3E3E" stroke="#FFA116" stroke-width="2"/><text y="5" text-anchor="middle" style="${F};font-weight:700;font-size:13px" fill="#FFA116">★</text></g>`;
+  }).join('');
+  const recent = badges[0] ? badges[0].displayName : 'No badges yet';
+
+  const contestPanel = contest ? `<rect x="10" y="10" width="780" height="92" rx="10" fill="${PANEL}"/>
+<text x="30" y="36" style="${F};font-size:12px" fill="${MUTED}">Contest Rating</text>
+<text x="30" y="66" style="${F};font-weight:700;font-size:26px" fill="${WHITE}">${Math.round(contest.rating).toLocaleString('en-US')}</text>
+<text x="230" y="36" style="${F};font-size:12px" fill="${MUTED}">Attended</text>
+<text x="230" y="66" style="${F};font-weight:700;font-size:20px" fill="${WHITE}">${contest.attendedContestsCount}</text>
+<text x="400" y="36" style="${F};font-size:12px" fill="${MUTED}">Top</text>
+<text x="400" y="66" style="${F};font-weight:700;font-size:20px" fill="${WHITE}">${contest.topPercentage}%</text>` : '';
+
   const facts = [
     ranking ? `Rank ${Number(ranking).toLocaleString('en-US')}` : null,
-    contest && contest.attendedContestsCount ? `Contest rating ${Math.round(contest.rating)}` : null,
     cal.totalActiveDays ? `${cal.totalActiveDays} active days` : null,
     cal.streak ? `Max streak ${cal.streak}` : null,
   ].filter(Boolean).join('  ·  ');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195">
-<style>
-  .ring{stroke-dasharray:${c.toFixed(1)};stroke-dashoffset:${c.toFixed(1)};animation:fill 1.2s ease-out forwards}
-  @keyframes fill{to{stroke-dashoffset:${(c * (1 - frac)).toFixed(1)}}}
-</style>
-<rect x="0.5" y="0.5" rx="4.5" width="466" height="194" fill="#FFFEFE" stroke="#E4E2E2"/>
-<text x="25" y="35" style="${FONT};font-weight:600;font-size:18px" fill="${TITLE}">LeetCode</text>
-<text x="442" y="35" text-anchor="end" style="${FONT};font-size:12px" fill="#8B949E">@${LC_USER}</text>
-<g transform="translate(80,110)">
-  <circle r="${r}" fill="none" stroke="#FFA116" stroke-opacity=".2" stroke-width="6"/>
-  <circle class="ring" r="${r}" fill="none" stroke="#FFA116" stroke-width="6" stroke-linecap="round" transform="rotate(-90)"/>
-  <text text-anchor="middle" y="6" style="${FONT};font-weight:800;font-size:22px" fill="${TEXT}">${all}</text>
-  <text text-anchor="middle" y="62" style="${FONT};font-weight:500;font-size:11px" fill="${TEXT}">problems solved</text>
-</g>
-${bars}
-<text x="165" y="178" style="${FONT};font-size:11px" fill="#8B949E">${esc(facts)}</text>
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="${H}" viewBox="0 0 800 ${H}">
+<rect width="800" height="${H}" rx="12" fill="${BG}"/>
+${contestPanel}
+<rect x="10" y="${top + 10}" width="330" height="180" rx="10" fill="${PANEL}"/>
+${segs}
+<text x="${cx}" y="${cy + 2}" text-anchor="middle" style="${F};font-weight:700;font-size:30px" fill="${WHITE}">${all}<tspan style="font-size:13px;font-weight:500" fill="${MUTED}">/${allTotal}</tspan></text>
+<text x="${cx}" y="${cy + 24}" text-anchor="middle" style="${F};font-size:13px" fill="#2CBB5D">✓ Solved</text>
+<text x="${cx}" y="${cy + 72}" text-anchor="middle" style="${F};font-size:11px" fill="${MUTED}">LeetCode @${LC_USER}</text>
+${boxes}
+<rect x="350" y="${top + 10}" width="440" height="180" rx="10" fill="${PANEL}"/>
+<text x="370" y="${top + 36}" style="${F};font-size:12px" fill="${MUTED}">Badges</text>
+<text x="370" y="${top + 62}" style="${F};font-weight:700;font-size:22px" fill="${WHITE}">${badges.length}</text>
+${badgeList}
+<text x="370" y="${top + 140}" style="${F};font-size:11px" fill="${MUTED}">Most Recent Badge</text>
+<text x="370" y="${top + 160}" style="${F};font-weight:600;font-size:14px" fill="${WHITE}">${esc(recent)}</text>
+<text x="770" y="${top + 178}" text-anchor="end" style="${F};font-size:11px" fill="${MUTED}">${esc(facts)}</text>
 </svg>`;
 }
 
