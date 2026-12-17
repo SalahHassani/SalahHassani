@@ -225,16 +225,7 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
@@ -243,8 +234,8 @@ _Updated automatically on 2026-12-17._
 
 <div align="center">
 
-<img height="195" src="https://raw.githubusercontent.com/SalahHassani/SalahHassani/output/stats.svg?v=2" alt="GitHub stats" />
-<img height="195" src="https://raw.githubusercontent.com/SalahHassani/SalahHassani/output/languages.svg?v=2" alt="Most used languages" />
+<img height="195" src="https://raw.githubusercontent.com/SalahHassani/SalahHassani/output/stats.svg?v=3" alt="GitHub stats" />
+<img height="195" src="https://raw.githubusercontent.com/SalahHassani/SalahHassani/output/languages.svg?v=3" alt="Most used languages" />
 
 #### Machine learning & data
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,anaconda&perline=8" alt="ML and data" />
