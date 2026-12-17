@@ -99,12 +99,72 @@ A broad foundation in computer science and mathematics, from theory to systems a
 
 ## 💼 Experience
 
-| Role | Where | When |
-|---|---|---|
-| 🔬 **Research Engineer** (part-time, remote) | [QuantSingularity](https://github.com/QuantSingularity), independent AI and quant-finance research lab | Dec 2026 – present |
-| 🌍 **Co-Founder, Digital Operations & Technology** | [SchengeN Routes](https://schengen-routes.vercel.app) | Sep 2026 – present |
-| ☕ **Java Developer** (internship) | NIX United, Budapest | Nov 2024 – Apr 2025 |
-| 🧩 **Full-stack Developer** (internship) | Lime Light Renhold AS, Oslo | Sep 2024 – Nov 2024 |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔬 Research Engineer</h3>
+
+**[QuantSingularity](https://github.com/QuantSingularity) · independent AI & quant-finance research lab**
+
+<img src="https://img.shields.io/badge/Current-2EA44F?style=flat-square" alt="Current" /> <img src="https://img.shields.io/badge/Dec_2026_–_present-555555?style=flat-square" alt="Dec 2026 – present" /> <img src="https://img.shields.io/badge/Part--time_·_Remote-8957E5?style=flat-square" alt="Part-time · Remote" />
+
+- Research papers with the founder, from idea to experiments
+- Building and testing ML models and pipelines in Python
+- Turning research ideas into reproducible code
+
+<img src="https://img.shields.io/badge/Machine_Learning-5A32A3?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Deep_Learning-5A32A3?style=flat-square" alt="Deep Learning" /> <img src="https://img.shields.io/badge/Python-5A32A3?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Research-5A32A3?style=flat-square" alt="Research" />
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🌍 Co-Founder · Digital Operations & Technology</h3>
+
+**[SchengeN Routes](https://schengen-routes.vercel.app) · European travel & relocation startup**
+
+<img src="https://img.shields.io/badge/Current-2EA44F?style=flat-square" alt="Current" /> <img src="https://img.shields.io/badge/Sep_2026_–_present-555555?style=flat-square" alt="Sep 2026 – present" /> <img src="https://img.shields.io/badge/Hybrid-8957E5?style=flat-square" alt="Hybrid" />
+
+- One of three founders
+- Lead website and backend development and the digital infrastructure
+- Run social media, brand communication and customer coordination
+
+<img src="https://img.shields.io/badge/Next.js-1F6FEB?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-1F6FEB?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/PostgreSQL-1F6FEB?style=flat-square" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Business_Development-1F6FEB?style=flat-square" alt="Business Development" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>☕ Java Developer · Internship</h3>
+
+**NIX United · enterprise software**
+
+<img src="https://img.shields.io/badge/Completed-6E7781?style=flat-square" alt="Completed" /> <img src="https://img.shields.io/badge/Nov_2024_–_Apr_2025-555555?style=flat-square" alt="Nov 2024 – Apr 2025" /> <img src="https://img.shields.io/badge/📍_Budapest_·_On--site-6E7781?style=flat-square" alt="📍 Budapest · On-site" />
+
+- Built and maintained backend components with Java and Spring
+- Relational databases and ORM with Hibernate
+- Microservices, testing, debugging and version control in a professional team
+
+<img src="https://img.shields.io/badge/Java-B07219?style=flat-square" alt="Java" /> <img src="https://img.shields.io/badge/Spring-B07219?style=flat-square" alt="Spring" /> <img src="https://img.shields.io/badge/Hibernate-B07219?style=flat-square" alt="Hibernate" /> <img src="https://img.shields.io/badge/Docker-B07219?style=flat-square" alt="Docker" /> <img src="https://img.shields.io/badge/Microservices-B07219?style=flat-square" alt="Microservices" />
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🧩 Full-stack Developer · Internship</h3>
+
+**Lime Light Renhold AS**
+
+<img src="https://img.shields.io/badge/Completed-6E7781?style=flat-square" alt="Completed" /> <img src="https://img.shields.io/badge/Sep_2024_–_Nov_2024-555555?style=flat-square" alt="Sep 2024 – Nov 2024" /> <img src="https://img.shields.io/badge/📍_Oslo,_Norway-6E7781?style=flat-square" alt="📍 Oslo, Norway" />
+
+- Developed and improved web application features
+- Worked across frontend and backend to integrate functionality
+- Focused on performance, debugging and deployment
+
+<img src="https://img.shields.io/badge/Full--stack-0E8A16?style=flat-square" alt="Full-stack" /> <img src="https://img.shields.io/badge/JavaScript-0E8A16?style=flat-square" alt="JavaScript" /> <img src="https://img.shields.io/badge/Web_Development-0E8A16?style=flat-square" alt="Web Development" />
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -249,16 +309,7 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
