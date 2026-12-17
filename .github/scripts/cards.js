@@ -102,7 +102,8 @@ async function fetchLeetCode() {
       userCalendar { streak totalActiveDays submissionCalendar }
       badges { displayName creationDate }
     }
-    userContestRanking(username: $u) { rating attendedContestsCount topPercentage }
+    userContestRanking(username: $u) { rating attendedContestsCount topPercentage globalRanking totalParticipants }
+    userContestRankingHistory(username: $u) { attended rating contest { startTime } }
   }`;
   const res = await fetch('https://leetcode.com/graphql', {
     method: 'POST',
@@ -124,79 +125,91 @@ function leetcodeCard(d) {
   const solved = Object.fromEntries(d.matchedUser.submitStatsGlobal.acSubmissionNum.map((q) => [q.difficulty, q.count]));
   const all = solved.All || 0;
   const allTotal = totals.All || 1;
-  const contest = d.userContestRanking && d.userContestRanking.attendedContestsCount ? d.userContestRanking : null;
+  const cr = d.userContestRanking && d.userContestRanking.attendedContestsCount ? d.userContestRanking : null;
+  const hist = (d.userContestRankingHistory || []).filter((h) => h.attended);
   const badges = (d.matchedUser.badges || []).slice().sort((a, b) => String(b.creationDate).localeCompare(String(a.creationDate)));
   const cal = d.matchedUser.userCalendar || {};
-  const ranking = d.matchedUser.profile.ranking;
 
-  const BG = '#1A1A1A', PANEL = '#282828', MUTED = '#9CA3AF', WHITE = '#EFF1F6';
-  const F = FONT;
-  const top = contest ? 112 : 0;
-  const H = top + 200;
+  const BG = '#1A1A1A', PANEL = '#282828', MUTED = '#9CA3AF', WHITE = '#EFF1F6', F = FONT;
+  const fmtN = (n) => Number(n).toLocaleString('en-US');
+  const monthYear = (t) => new Date(t * 1000).toLocaleString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
-  // Ring: 270 degree arc split by difficulty
-  const R = 58, cx = 110, cy = top + 105;
+  // Block 1: contest rating
+  const label = (x, y, t) => `<text x="${x}" y="${y}" style="${F};font-size:11px" fill="${MUTED}">${t}</text>`;
+  const big = (x, y, t, size = 22) => `<text x="${x}" y="${y}" style="${F};font-weight:700;font-size:${size}px" fill="${WHITE}">${t}</text>`;
+  let chart;
+  if (hist.length >= 2) {
+    const rs = hist.map((h) => h.rating), lo = Math.min(...rs) - 20, hi = Math.max(...rs) + 20;
+    const pts = hist.map((h, i) => [30 + (i / (hist.length - 1)) * 420, 130 - ((h.rating - lo) / (hi - lo)) * 40]);
+    chart = `<polyline points="${pts.map((p) => p.map((v) => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#FFA116" stroke-width="2"/>
+<circle cx="${pts[pts.length - 1][0].toFixed(1)}" cy="${pts[pts.length - 1][1].toFixed(1)}" r="3.5" fill="${WHITE}"/>
+${label(30, 152, monthYear(hist[0].contest.startTime))}<text x="450" y="152" text-anchor="end" style="${F};font-size:11px" fill="${MUTED}">${monthYear(hist[hist.length - 1].contest.startTime)}</text>`;
+  } else {
+    chart = `<line x1="30" y1="115" x2="450" y2="115" stroke="#3E3E3E" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="240" y="143" text-anchor="middle" style="${F};font-size:11px" fill="${MUTED}">${cr ? 'Rating history appears after your second contest' : 'Join a LeetCode contest to start your rating'}</text>`;
+  }
+  const b1 = `<rect x="10" y="10" width="470" height="155" rx="10" fill="${PANEL}"/>
+${label(30, 34, 'Contest Rating')}${big(30, 62, cr ? fmtN(Math.round(cr.rating)) : '—')}
+${label(190, 34, 'Global Ranking')}<text x="190" y="60" style="${F};font-weight:600;font-size:14px" fill="${WHITE}">${cr && cr.globalRanking ? fmtN(cr.globalRanking) : '—'}<tspan fill="${MUTED}" style="font-size:11px">${cr && cr.totalParticipants ? '/' + fmtN(cr.totalParticipants) : ''}</tspan></text>
+${label(350, 34, 'Attended')}<text x="350" y="60" style="${F};font-weight:600;font-size:14px" fill="${WHITE}">${cr ? cr.attendedContestsCount : 0}</text>
+${chart}`;
+
+  // Block 2: top percentage with a rating-distribution style histogram
+  const shape = [2, 3, 5, 9, 16, 26, 38, 30, 22, 15, 10, 7, 5, 4, 3, 2, 2, 1, 1, 1];
+  const top = cr ? cr.topPercentage : null;
+  const hiIdx = top != null ? Math.min(shape.length - 1, Math.max(0, Math.round((1 - top / 100) * (shape.length - 1)))) : -1;
+  const bars = shape.map((h, i) => {
+    const bh = h * 2;
+    return `<rect x="${510 + i * 13}" y="${150 - bh}" width="9" height="${bh}" rx="1.5" fill="${i === hiIdx ? '#FFA116' : '#3E3E3E'}"/>`;
+  }).join('');
+  const b2 = `<rect x="490" y="10" width="300" height="155" rx="10" fill="${PANEL}"/>
+${label(510, 34, 'Top')}${big(510, 62, top != null ? `${top}%` : '—')}
+${bars}`;
+
+  // Block 3: solved ring split by difficulty
+  const R = 56, cx = 115, cy = 270;
   const pt = (a) => [cx + R * Math.cos(a), cy + R * Math.sin(a)];
-  const arc = (a0, a1, color, w) => {
+  const arc = (a0, a1, color) => {
     const [x0, y0] = pt(a0), [x1, y1] = pt(a1);
-    const large = a1 - a0 > Math.PI ? 1 : 0;
-    return `<path d="M${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 ${large} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round"/>`;
+    return `<path d="M${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}" fill="none" stroke="${color}" stroke-width="5" stroke-linecap="round"/>`;
   };
   const A0 = Math.PI * 0.75, SPAN = Math.PI * 1.5, GAP = 0.06;
   let segs = '', a = A0;
   for (const k of ['Easy', 'Medium', 'Hard']) {
     const share = (totals[k] || 0) / allTotal;
     const s0 = a + GAP / 2, s1 = a + share * SPAN - GAP / 2;
-    segs += arc(s0, s1, DIFF[k] + '33', 5);
-    const done = (solved[k] || 0) / (totals[k] || 1);
-    if (solved[k]) segs += arc(s0, Math.max(s0 + 0.04, s0 + (s1 - s0) * done), DIFF[k], 5);
+    segs += arc(s0, s1, DIFF[k] + '33');
+    if (solved[k]) segs += arc(s0, Math.max(s0 + 0.04, s0 + (s1 - s0) * (solved[k] / (totals[k] || 1))), DIFF[k]);
     a += share * SPAN;
   }
-
   const boxes = ['Easy', 'Medium', 'Hard'].map((k, i) => {
-    const y = top + 30 + i * 52;
-    const label = k === 'Medium' ? 'Med.' : k;
-    return `<rect x="215" y="${y}" width="105" height="44" rx="8" fill="#333333"/>
-<text x="267.5" y="${y + 18}" text-anchor="middle" style="${F};font-weight:600;font-size:12px" fill="${DIFF[k]}">${label}</text>
-<text x="267.5" y="${y + 35}" text-anchor="middle" style="${F};font-weight:600;font-size:12px" fill="${WHITE}">${solved[k] || 0}/${totals[k] || 0}</text>`;
+    const y = 195 + i * 52;
+    return `<rect x="300" y="${y}" width="160" height="44" rx="8" fill="#333333"/>
+<text x="380" y="${y + 18}" text-anchor="middle" style="${F};font-weight:600;font-size:12px" fill="${DIFF[k]}">${k === 'Medium' ? 'Med.' : k}</text>
+<text x="380" y="${y + 35}" text-anchor="middle" style="${F};font-weight:600;font-size:12px" fill="${WHITE}">${solved[k] || 0}/${totals[k] || 0}</text>`;
   }).join('\n');
-
-  const badgeList = badges.slice(0, 3).map((b, i) => {
-    const x = 400 + i * 56;
-    return `<g transform="translate(${x},${top + 92})"><path d="M0 -22 L19 -11 L19 11 L0 22 L-19 11 L-19 -11 Z" fill="#3E3E3E" stroke="#FFA116" stroke-width="2"/><text y="5" text-anchor="middle" style="${F};font-weight:700;font-size:13px" fill="#FFA116">★</text></g>`;
-  }).join('');
-  const recent = badges[0] ? badges[0].displayName : 'No badges yet';
-
-  const contestPanel = contest ? `<rect x="10" y="10" width="780" height="92" rx="10" fill="${PANEL}"/>
-<text x="30" y="36" style="${F};font-size:12px" fill="${MUTED}">Contest Rating</text>
-<text x="30" y="66" style="${F};font-weight:700;font-size:26px" fill="${WHITE}">${Math.round(contest.rating).toLocaleString('en-US')}</text>
-<text x="230" y="36" style="${F};font-size:12px" fill="${MUTED}">Attended</text>
-<text x="230" y="66" style="${F};font-weight:700;font-size:20px" fill="${WHITE}">${contest.attendedContestsCount}</text>
-<text x="400" y="36" style="${F};font-size:12px" fill="${MUTED}">Top</text>
-<text x="400" y="66" style="${F};font-weight:700;font-size:20px" fill="${WHITE}">${contest.topPercentage}%</text>` : '';
-
-  const facts = [
-    ranking ? `Rank ${Number(ranking).toLocaleString('en-US')}` : null,
-    cal.totalActiveDays ? `${cal.totalActiveDays} active days` : null,
-    cal.streak ? `Max streak ${cal.streak}` : null,
-  ].filter(Boolean).join('  ·  ');
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="${H}" viewBox="0 0 800 ${H}">
-<rect width="800" height="${H}" rx="12" fill="${BG}"/>
-${contestPanel}
-<rect x="10" y="${top + 10}" width="330" height="180" rx="10" fill="${PANEL}"/>
+  const b3 = `<rect x="10" y="175" width="470" height="180" rx="10" fill="${PANEL}"/>
 ${segs}
 <text x="${cx}" y="${cy + 2}" text-anchor="middle" style="${F};font-weight:700;font-size:30px" fill="${WHITE}">${all}<tspan style="font-size:13px;font-weight:500" fill="${MUTED}">/${allTotal}</tspan></text>
 <text x="${cx}" y="${cy + 24}" text-anchor="middle" style="${F};font-size:13px" fill="#2CBB5D">✓ Solved</text>
-<text x="${cx}" y="${cy + 72}" text-anchor="middle" style="${F};font-size:11px" fill="${MUTED}">LeetCode @${LC_USER}</text>
-${boxes}
-<rect x="350" y="${top + 10}" width="440" height="180" rx="10" fill="${PANEL}"/>
-<text x="370" y="${top + 36}" style="${F};font-size:12px" fill="${MUTED}">Badges</text>
-<text x="370" y="${top + 62}" style="${F};font-weight:700;font-size:22px" fill="${WHITE}">${badges.length}</text>
-${badgeList}
-<text x="370" y="${top + 140}" style="${F};font-size:11px" fill="${MUTED}">Most Recent Badge</text>
-<text x="370" y="${top + 160}" style="${F};font-weight:600;font-size:14px" fill="${WHITE}">${esc(recent)}</text>
-<text x="770" y="${top + 178}" text-anchor="end" style="${F};font-size:11px" fill="${MUTED}">${esc(facts)}</text>
+<text x="${cx}" y="${cy + 70}" text-anchor="middle" style="${F};font-size:11px" fill="${MUTED}">${cal.totalActiveDays || 0} active days · max streak ${cal.streak || 0}</text>
+${boxes}`;
+
+  // Block 4: badges
+  const hexes = badges.slice(0, 3).map((b, i) =>
+    `<g transform="translate(${590 + i * 56},265)"><path d="M0 -22 L19 -11 L19 11 L0 22 L-19 11 L-19 -11 Z" fill="#3E3E3E" stroke="#FFA116" stroke-width="2"/><text y="5" text-anchor="middle" style="${F};font-weight:700;font-size:13px" fill="#FFA116">★</text></g>`).join('');
+  const b4 = `<rect x="490" y="175" width="300" height="180" rx="10" fill="${PANEL}"/>
+${label(510, 200, 'Badges')}${big(510, 228, badges.length)}
+${hexes || `<g transform="translate(640,265)" opacity=".5"><path d="M0 -22 L19 -11 L19 11 L0 22 L-19 11 L-19 -11 Z" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="4 3"/></g>`}
+${label(510, 318, 'Most Recent Badge')}
+<text x="510" y="338" style="${F};font-weight:600;font-size:14px" fill="${WHITE}">${esc(badges[0] ? badges[0].displayName : 'Your first badge is coming')}</text>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="365" viewBox="0 0 800 365">
+<rect width="800" height="365" rx="12" fill="${BG}"/>
+${b1}
+${b2}
+${b3}
+${b4}
 </svg>`;
 }
 
