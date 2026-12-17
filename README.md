@@ -28,10 +28,9 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SalahHassani&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=SalahHassani&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=SalahHassani&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SalahHassani&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+<br /><br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SalahHassani/SalahHassani/output/github-snake-dark.svg" />
@@ -57,16 +56,7 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 ### Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
