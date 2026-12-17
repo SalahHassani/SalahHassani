@@ -131,14 +131,84 @@ Algorithms, databases, operating systems, AI, machine learning, cryptography
 
 ## 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🏆 [**SkyVision**](https://github.com/SalahHassani/SkyVision) | Cloud-type classification from 180° sky camera images. 1st place at TU Berlin's ML Hackathon (93.8% Macro-F1) | PyTorch · CLIP · DINOv2 · SigLIP · ConvNeXt |
-| 🎨 [**Comic Generation Platform**](https://github.com/SalahHassani/THESIS_PROJECT) | BSc thesis: turns written stories into consistent comic panels | Stable Diffusion · FastAPI · PostgreSQL |
-| 🤝 [**Human–AI Decision Platform**](https://github.com/SalahHassani/human-ai-decision-platform) | Research app for multi-round human–AI group decisions with live discussion and voting · [live](https://human-ai-decision-platform.onrender.com) | FastAPI · React · PostgreSQL · WebSockets |
-| 🧪 [**Human–AI Interaction Lab**](https://github.com/SalahHassani/human-ai-interaction-lab) | Web platform for interactive human–AI research workflows · [live](https://human-ai-interaction-lab.vercel.app) | React · TypeScript · Tailwind |
-| 🔐 [**Biometric Access System**](https://github.com/SalahHassani/biometric-system) | Real-time face recognition: detection, alignment, ArcFace embeddings, matching | Python · OpenCV · ArcFace · SQLite |
-| 🌫️ [**Air Quality Monitoring System**](https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-) | FastAPI backend and live map dashboard over 100k+ sensor readings | FastAPI · Plotly · Mapbox |
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+### ⭐ 🧠 Memory Engine &nbsp; <img src="https://img.shields.io/badge/Flagship-F2C94C?style=flat-square" alt="Flagship" /> <img src="https://img.shields.io/badge/In_progress_·_v0.6-8957E5?style=flat-square" alt="In progress · v0.6" /> <img src="https://img.shields.io/badge/Private_repo-555555?style=flat-square" alt="Private repo" />
+A private, local-first <b>digital twin</b> desktop app. You write and talk to it a few minutes a day; it remembers your life, learns how you talk and grows a little more "you", with everything encrypted on your own machine. Local speech-to-text, meaning-based search, memory you confirm, and a reviewed dataset in your own words for fine-tuning a personal model later.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLCipher-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLCipher" /> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏆 <a href="https://github.com/SalahHassani/SkyVision"><b>SkyVision</b></a>
+Cloud-type classification from 180° sky camera images. <b>1st place</b> out of 25 teams at TU Berlin's ML Hackathon, <b>93.8% Macro-F1</b>.
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/CLIP-412991?style=flat-square" alt="CLIP" /> <img src="https://img.shields.io/badge/DINOv2-0467DF?style=flat-square" alt="DINOv2" /> <img src="https://img.shields.io/badge/SigLIP-4285F4?style=flat-square" alt="SigLIP" /> <img src="https://img.shields.io/badge/ConvNeXt-555555?style=flat-square" alt="ConvNeXt" />
+
+<a href="https://github.com/SalahHassani/SkyVision"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 <a href="https://github.com/SalahHassani/THESIS_PROJECT"><b>Comic Generation Platform</b></a>
+BSc thesis: turns written stories into comic panels with consistent characters, served through a web app.
+
+<img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" alt="Stable Diffusion" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+<a href="https://github.com/SalahHassani/THESIS_PROJECT"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a> <a href="https://www.researchgate.net/profile/Salah-Uddin-38"><img src="https://img.shields.io/badge/Thesis-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="Thesis" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤝 <a href="https://github.com/SalahHassani/human-ai-decision-platform"><b>Human–AI Decision Platform</b></a>
+Research app for multi-round human–AI group decisions, with real-time discussion, live voting and session tracking.
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/WebSockets-555555?style=flat-square" alt="WebSockets" />
+
+<a href="https://human-ai-decision-platform.onrender.com"><img src="https://img.shields.io/badge/Live-2EA44F?style=for-the-badge" alt="Live" /></a> <a href="https://github.com/SalahHassani/human-ai-decision-platform"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 <a href="https://github.com/SalahHassani/human-ai-interaction-lab"><b>Human–AI Interaction Lab</b></a>
+Web platform for interactive human–AI research workflows: participant sessions, AI-assisted tasks and data inspection.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+
+<a href="https://human-ai-interaction-lab.vercel.app"><img src="https://img.shields.io/badge/Live-2EA44F?style=for-the-badge" alt="Live" /></a> <a href="https://github.com/SalahHassani/human-ai-interaction-lab"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 <a href="https://github.com/SalahHassani/biometric-system"><b>Biometric Access System</b></a>
+Real-time face recognition pipeline: detection, alignment, ArcFace embeddings, storage and matching.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/ArcFace-555555?style=flat-square" alt="ArcFace" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+
+<a href="https://github.com/SalahHassani/biometric-system"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌫️ <a href="https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-"><b>Air Quality Monitoring System</b></a>
+FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboard with time-series charts.
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" /> <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
+
+<a href="https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -155,16 +225,7 @@ Algorithms, databases, operating systems, AI, machine learning, cryptography
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
