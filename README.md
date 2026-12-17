@@ -172,20 +172,69 @@ A broad foundation in computer science and mathematics, from theory to systems a
 
 <table>
 <tr>
-<td valign="top">
+<td colspan="3">
 
-**SchengeN Routes** is a European travel and relocation startup I co-founded with two partners. We help people travel to, move to and explore Europe: Schengen travel and residency guidance, accommodation, flights, transport and insurance options.
+<h3>SchengeN Routes · your gateway to Europe</h3>
 
-**My part:** I lead the website and its backend, the company's digital infrastructure and its social media presence.
+<img src="https://img.shields.io/badge/Co--Founder-1F6FEB?style=flat-square" alt="Co-Founder" /> <img src="https://img.shields.io/badge/Since_Sep_2026-555555?style=flat-square" alt="Since Sep 2026" /> <img src="https://img.shields.io/badge/Startup_·_3_founders-8957E5?style=flat-square" alt="Startup · 3 founders" /> <img src="https://img.shields.io/badge/Hybrid-6E7781?style=flat-square" alt="Hybrid" />
 
-- Structured Schengen travel and residency guidance
+A European travel and relocation startup I co-founded with two partners. We help students, travellers and newcomers move to, study in and explore Europe, with personal support at every step.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**🎓 Students**<br />
+<sub>University accommodation search and support for international students moving to Europe</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**🛂 Visas & residency**<br />
+<sub>Guidance on Schengen visas, residence permits and the paperwork around them</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**🏠 Accommodation**<br />
+<sub>Places to stay that match each client's preferences, needs and budget</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**🧳 Travel arrangements**<br />
+<sub>Flight options, local transport and travel insurance, coordinated in one place</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**🤝 Relocation support**<br />
+<sub>Personal help for people settling into a new country and city</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**🗺️ Explore Europe**<br />
+<sub>Tailored trips and routes for people who want to see more of the Schengen area</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="3">
+
+**🛠️ My part:** I lead the website and its backend, the company's digital infrastructure and its social media presence.
+
+- Structured Schengen travel and residency guidance on the site
 - Client enquiries through validated API endpoints, with automatic SNR reference numbers and enquiry tracking
 - Deployed on Vercel, with Docker for local development and automated CI/CD
 
 <a href="https://schengen-routes.vercel.app"><img src="https://img.shields.io/badge/Visit_the_site-1F6FEB?style=for-the-badge" alt="Visit the site" /></a>
 <a href="https://github.com/SalahHassani/schengen-routes"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
-
-<img src="https://skillicons.dev/icons?i=nextjs,ts,postgres,docker,vercel" alt="Next.js, TypeScript, PostgreSQL, Docker, Vercel" />
+&nbsp;
+<img height="28" src="https://skillicons.dev/icons?i=nextjs,ts,postgres,docker,vercel" alt="Next.js, TypeScript, PostgreSQL, Docker, Vercel" />
 
 </td>
 </tr>
@@ -309,16 +358,7 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 ### 🔄 Recently updated
 
 <!-- RECENT_PROJECTS:START -->
-| Repository | Description | Language | Last update |
-|---|---|---|---|
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
-| [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
-
-_Updated automatically on 2026-12-17._
+_This list updates itself every day._
 <!-- RECENT_PROJECTS:END -->
 
 ---
