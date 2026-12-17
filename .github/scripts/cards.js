@@ -116,11 +116,15 @@ function streakCard(days) {
 <line x1="330" y1="28" x2="330" y2="170" stroke="#E4E2E2" stroke-opacity=".6"/>
 ${col(82.5, total, 'Total Contributions', 'Past year', BLUE)}
 <g transform="translate(247.5,71)">
-  <circle r="${r}" fill="none" stroke="${BLUE}" stroke-width="5"/>
-  <text y="10" text-anchor="middle" style="${FONT};font-weight:700;font-size:28px" fill="${PURPLE}">${current}</text>
-  <path transform="translate(-12,-62) scale(1.5)" d="M8 0c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z" fill="${BLUE}" stroke="${BG}" stroke-width="2"/>
+  <defs>
+    <linearGradient id="fireRing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB703"/><stop offset=".5" stop-color="#FB8500"/><stop offset="1" stop-color="#E63946"/></linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E63946"/><stop offset=".55" stop-color="#FB8500"/><stop offset="1" stop-color="#FFD166"/></linearGradient>
+  </defs>
+  <circle r="${r}" fill="none" stroke="url(#fireRing)" stroke-width="5"/>
+  <text y="10" text-anchor="middle" style="${FONT};font-weight:700;font-size:28px" fill="#FB8500">${current}</text>
+  <path transform="translate(-16,-66) scale(2)" d="M8 0c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z" fill="url(#flame)" stroke="${BG}" stroke-width="1.5"/>
 </g>
-<text x="247.5" y="140" text-anchor="middle" style="${FONT};font-weight:700;font-size:14px" fill="${PURPLE}">Current Streak</text>
+<text x="247.5" y="140" text-anchor="middle" style="${FONT};font-weight:700;font-size:14px" fill="#FB8500">Current Streak</text>
 <text x="247.5" y="162" text-anchor="middle" style="${FONT};font-size:12px" fill="${TEAL}">${current ? range(cStart, cEnd) : 'Start one today'}</text>
 ${col(412.5, longest, 'Longest Streak', range(lStart, lEnd), BLUE)}
 </svg>`;
