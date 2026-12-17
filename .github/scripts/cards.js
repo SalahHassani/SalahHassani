@@ -89,6 +89,43 @@ ${legend}
 }
 
 
+
+// ---------- Streak (from GitHub's own contribution calendar) ----------
+function streakCard(days) {
+  // days: [{date:'YYYY-MM-DD', count:n}] oldest first, ending today
+  const total = days.reduce((t, d) => t + d.count, 0);
+  let longest = 0, run = 0, lStart = null, lEnd = null, curStart = null;
+  for (const d of days) {
+    if (d.count > 0) { if (run === 0) curStart = d.date; run++; if (run > longest) { longest = run; lStart = curStart; lEnd = d.date; } }
+    else run = 0;
+  }
+  let i = days.length - 1;
+  if (i >= 0 && days[i].count === 0) i--; // today not started yet: streak still counts until midnight
+  let current = 0, cEnd = i >= 0 ? days[i].date : null, cStart = cEnd;
+  while (i >= 0 && days[i].count > 0) { current++; cStart = days[i].date; i--; }
+  const nice = (s) => s ? new Date(s + 'T00:00:00Z').toLocaleString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : '';
+  const range = (a, b) => (a && b ? (a === b ? nice(a) : `${nice(a)} - ${nice(b)}`) : '');
+  const BG = '#1A1B27', BLUE = '#70A5FD', PURPLE = '#BF91F3', TEAL = '#38BDAE';
+  const col = (x, value, label, sub, color) => `<text x="${x}" y="92" text-anchor="middle" style="${FONT};font-weight:700;font-size:28px" fill="${color}">${value}</text>
+<text x="${x}" y="130" text-anchor="middle" style="${FONT};font-size:14px" fill="${color}">${label}</text>
+<text x="${x}" y="160" text-anchor="middle" style="${FONT};font-size:12px" fill="${TEAL}">${sub}</text>`;
+  const r = 40, c = 2 * Math.PI * r;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+<rect width="495" height="195" rx="4.5" fill="${BG}"/>
+<line x1="165" y1="28" x2="165" y2="170" stroke="#E4E2E2" stroke-opacity=".6"/>
+<line x1="330" y1="28" x2="330" y2="170" stroke="#E4E2E2" stroke-opacity=".6"/>
+${col(82.5, total, 'Total Contributions', 'Past year', BLUE)}
+<g transform="translate(247.5,71)">
+  <circle r="${r}" fill="none" stroke="${BLUE}" stroke-width="5"/>
+  <text y="10" text-anchor="middle" style="${FONT};font-weight:700;font-size:28px" fill="${PURPLE}">${current}</text>
+  <path transform="translate(-12,-62) scale(1.5)" d="M8 0c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z" fill="${BLUE}" stroke="${BG}" stroke-width="2"/>
+</g>
+<text x="247.5" y="140" text-anchor="middle" style="${FONT};font-weight:700;font-size:14px" fill="${PURPLE}">Current Streak</text>
+<text x="247.5" y="162" text-anchor="middle" style="${FONT};font-size:12px" fill="${TEAL}">${current ? range(cStart, cEnd) : 'Start one today'}</text>
+${col(412.5, longest, 'Longest Streak', range(lStart, lEnd), BLUE)}
+</svg>`;
+}
+
 // ---------- LeetCode ----------
 const LC_USER = 'SHassani';
 const DIFF = { Easy: '#00B8A3', Medium: '#FFC01E', Hard: '#EF4743' };
@@ -273,6 +310,9 @@ module.exports = async ({ github, context }) => {
           restrictedContributionsCount
           contributionCalendar { totalContributions }
         }
+        lastYear: contributionsCollection {
+          contributionCalendar { weeks { contributionDays { date contributionCount } } }
+        }
       }
     }`,
     { login, from: `${year}-01-01T00:00:00Z` }
@@ -303,5 +343,7 @@ module.exports = async ({ github, context }) => {
   const displayName = (u.name || login).split(' ').slice(0, 2).join(' ');
   fs.writeFileSync('dist/stats.svg', statsCard(displayName, rows, fmt(cc.contributionCalendar.totalContributions), `contributions ${year}`));
   fs.writeFileSync('dist/languages.svg', languagesCard(langs));
+  const days = u.lastYear.contributionCalendar.weeks.flatMap((w) => w.contributionDays).map((d) => ({ date: d.date, count: d.contributionCount }));
+  fs.writeFileSync('dist/streak.svg', streakCard(days));
   await writeLeetCode(github, context);
 };
