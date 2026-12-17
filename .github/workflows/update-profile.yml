@@ -64,7 +64,14 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Publish snake to output branch
+      - name: Draw stats and languages cards
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run = require('./.github/scripts/cards.js');
+            await run({ github, context });
+
+      - name: Publish snake and cards to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
