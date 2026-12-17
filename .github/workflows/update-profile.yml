@@ -56,6 +56,13 @@ jobs:
           git diff --cached --quiet || git commit -m "Update recently updated projects"
           git push
 
+      - name: Draw stats and languages cards
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run = require('./.github/scripts/cards.js');
+            await run({ github, context });
+
       - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
@@ -63,13 +70,6 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Draw stats and languages cards
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const run = require('./.github/scripts/cards.js');
-            await run({ github, context });
 
       - name: Publish snake and cards to output branch
         uses: crazy-max/ghaction-github-pages@v4
