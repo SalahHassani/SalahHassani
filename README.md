@@ -113,6 +113,14 @@ A broad foundation in computer science and mathematics, from theory to systems a
 - Building and testing ML models and pipelines in Python
 - Turning research ideas into reproducible code
 
+Projects:
+[AlphaMind](https://github.com/QuantSingularity/AlphaMind) (quant AI research & paper-trading platform) ·
+[DeltaForge](https://github.com/QuantSingularity/DeltaForge) (multi-strategy crypto & forex system) ·
+[Flowlet](https://github.com/QuantSingularity/Flowlet) (embedded finance platform) ·
+[Multi-Agent Fraud Detection](https://github.com/QuantSingularity/Multi-Agent-AI-Systems-for-Financial-Fraud-Detection)
+
+- On AlphaMind: moved the platform to real delayed market data, added sign-in and per-user paper trading, and made every backtest figure measured or marked N/A
+
 <img src="https://img.shields.io/badge/Machine_Learning-5A32A3?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Deep_Learning-5A32A3?style=flat-square" alt="Deep Learning" /> <img src="https://img.shields.io/badge/Python-5A32A3?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Research-5A32A3?style=flat-square" alt="Research" />
 
 </td>
