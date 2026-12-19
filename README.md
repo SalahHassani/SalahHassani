@@ -132,9 +132,15 @@ Projects:
 
 <img src="https://img.shields.io/badge/Current-2EA44F?style=flat-square" alt="Current" /> <img src="https://img.shields.io/badge/Sep_2026_–_present-555555?style=flat-square" alt="Sep 2026 – present" /> <img src="https://img.shields.io/badge/Hybrid-8957E5?style=flat-square" alt="Hybrid" />
 
-- One of three founders
-- Lead website and backend development and the digital infrastructure
-- Run social media, brand communication and customer coordination
+- One of three founders: I run the technology side and bring ideas for new services to my partners
+- Built and run the website and its backend: Schengen travel and residency guidance, and a client enquiry API that gives every request an SNR reference number and tracks it
+- Set up the digital infrastructure: Vercel hosting, Docker for local development and automated CI/CD
+- Run social media and brand communication, including the company's LinkedIn page, and coordinate with clients
+
+**What we help with**<br />
+<img src="https://img.shields.io/badge/🎓_Student_housing-6E7781?style=flat-square" alt="Student housing" /> <img src="https://img.shields.io/badge/🛂_Visas_%26_residency-6E7781?style=flat-square" alt="Visas and residency" /> <img src="https://img.shields.io/badge/🏠_Accommodation-6E7781?style=flat-square" alt="Accommodation" /> <img src="https://img.shields.io/badge/🧳_Travel-6E7781?style=flat-square" alt="Travel" /> <img src="https://img.shields.io/badge/🤝_Relocation-6E7781?style=flat-square" alt="Relocation" />
+
+<a href="https://schengen-routes.vercel.app"><img src="https://img.shields.io/badge/Visit_the_site-1F6FEB?style=for-the-badge" alt="Visit the site" /></a> <a href="https://github.com/SalahHassani/schengen-routes"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
 
 <img src="https://img.shields.io/badge/Next.js-1F6FEB?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-1F6FEB?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/PostgreSQL-1F6FEB?style=flat-square" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Business_Development-1F6FEB?style=flat-square" alt="Business Development" />
 
@@ -284,6 +290,25 @@ A private, local-first <b>digital twin</b> desktop app. You write and talk to it
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+### 📈 <a href="https://github.com/QuantSingularity/AlphaMind"><b>AlphaMind</b></a> &nbsp; <img src="https://img.shields.io/badge/Research_Engineer_@_QuantSingularity-5A32A3?style=flat-square" alt="Research Engineer at QuantSingularity" /> <img src="https://img.shields.io/badge/Working_prototype_·_paper_trading-2EA44F?style=flat-square" alt="Working prototype, paper trading" />
+A full-stack quant trading platform: FastAPI backend, React dashboard and React Native app, plus an ML research library (forecasting transformers, RL agents, Bayesian risk). <b>My part (18 commits, merged Dec 2026):</b>
+
+- 📡 Moved the platform from seeded numbers to <b>real delayed market data</b> (Yahoo Finance), with every response naming its source
+- 🔐 Added <b>sign-in</b> with users stored in the database and a token on every data endpoint
+- 💼 Built <b>per-user paper trading</b>: fills move cash and positions, valued at the latest feed price
+- 📊 Made every backtest figure <b>measured on real prices or marked N/A</b>, with alpha, beta and reproducible charts
+
+<a href="https://github.com/QuantSingularity/AlphaMind"><img src="https://raw.githubusercontent.com/QuantSingularity/AlphaMind/main/docs/images/homepage.webp" width="100%" alt="AlphaMind home page" /></a>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white" alt="React Native" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+
+<a href="https://github.com/QuantSingularity/AlphaMind"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a> <a href="https://github.com/QuantSingularity/AlphaMind/commits/main?author=SalahHassani"><img src="https://img.shields.io/badge/My_commits-5A32A3?style=for-the-badge&logo=git&logoColor=white" alt="My commits" /></a> <a href="https://github.com/QuantSingularity/AlphaMind#strategy-comparison"><img src="https://img.shields.io/badge/Backtest_results-1F6FEB?style=for-the-badge" alt="Backtest results" /></a>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏆 <a href="https://github.com/SalahHassani/SkyVision"><b>SkyVision</b></a>
@@ -311,7 +336,7 @@ BSc thesis: turns written stories into comic panels with consistent characters, 
 ### 🤝 <a href="https://github.com/SalahHassani/human-ai-decision-platform"><b>Human–AI Decision Platform</b></a>
 Research app for multi-round human–AI group decisions, with real-time discussion, live voting and session tracking.
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/WebSockets-555555?style=flat-square" alt="WebSockets" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/WebSockets-555555?style=flat-square" alt="WebSockets" />
 
 <a href="https://human-ai-decision-platform.onrender.com"><img src="https://img.shields.io/badge/Live-2EA44F?style=for-the-badge" alt="Live" /></a> <a href="https://github.com/SalahHassani/human-ai-decision-platform"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
@@ -321,7 +346,7 @@ Research app for multi-round human–AI group decisions, with real-time discussi
 ### 🧪 <a href="https://github.com/SalahHassani/human-ai-interaction-lab"><b>Human–AI Interaction Lab</b></a>
 Web platform for interactive human–AI research workflows: participant sessions, AI-assisted tasks and data inspection.
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
 
 <a href="https://human-ai-interaction-lab.vercel.app"><img src="https://img.shields.io/badge/Live-2EA44F?style=for-the-badge" alt="Live" /></a> <a href="https://github.com/SalahHassani/human-ai-interaction-lab"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
@@ -357,7 +382,6 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 
 | Project | What it does | Stack |
 |---|---|---|
-| 📈 [**AlphaMind**](https://github.com/QuantSingularity/AlphaMind) | QuantSingularity's quant AI research and paper-trading platform: real delayed market data, sign-in with per-user portfolios, and backtests measured on real prices | Python · FastAPI · React · React Native |
 | 🏢 [**Atlantic Budapest**](https://github.com/SalahHassani/atlantic-budapest) | Business website for a Budapest company that helps couriers register as sole proprietors and get onboarded ([live](https://salahhassani.github.io/atlantic-budapest/)) | React · Vite · Tailwind |
 | 🧬 [**Chemoresistance prediction**](https://github.com/SalahHassani/chemoresistance-prediction) | Predicts chemotherapy resistance in cancer cell lines from DNA methylation data; two classifiers compared with 5-fold cross-validated ROC-AUC (FU Berlin coursework) | Python · scikit-learn |
 | 🛡️ **Privacy Avatar** | Local-first app that removes personal data from documents before they reach a cloud AI model, with a local LLM on AMD Lemonade (Local Hack for Local AI, Berlin) | Local LLM · Python |
