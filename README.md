@@ -395,12 +395,12 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 <!-- RECENT_PROJECTS:START -->
 | Repository | Description | Language | Last update |
 |---|---|---|---|
+| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-19 |
+| [**salahhassani.github.io**](https://github.com/SalahHassani/salahhassani.github.io) |  | CSS | 2026-12-19 |
 | [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
 | [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-13 |
 | [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
 | [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
-| [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
 
 _Updated automatically on 2026-12-19._
 <!-- RECENT_PROJECTS:END -->
