@@ -375,7 +375,7 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 | [**learn-german-daily**](https://github.com/SalahHassani/learn-german-daily) |  | TypeScript | 2026-11-29 |
 | [**schengen-routes**](https://github.com/SalahHassani/schengen-routes) |  | TypeScript | 2026-11-25 |
 
-_Updated automatically on 2026-12-18._
+_Updated automatically on 2026-12-19._
 <!-- RECENT_PROJECTS:END -->
 
 ---
