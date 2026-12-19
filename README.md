@@ -357,6 +357,9 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 
 | Project | What it does | Stack |
 |---|---|---|
+| 📈 [**AlphaMind**](https://github.com/QuantSingularity/AlphaMind) | QuantSingularity's quant AI research and paper-trading platform: real delayed market data, sign-in with per-user portfolios, and backtests measured on real prices | Python · FastAPI · React · React Native |
+| 🏢 [**Atlantic Budapest**](https://github.com/SalahHassani/atlantic-budapest) | Business website for a Budapest company that helps couriers register as sole proprietors and get onboarded ([live](https://salahhassani.github.io/atlantic-budapest/)) | React · Vite · Tailwind |
+| 🧬 [**Chemoresistance prediction**](https://github.com/SalahHassani/chemoresistance-prediction) | Predicts chemotherapy resistance in cancer cell lines from DNA methylation data; two classifiers compared with 5-fold cross-validated ROC-AUC (FU Berlin coursework) | Python · scikit-learn |
 | 🛡️ **Privacy Avatar** | Local-first app that removes personal data from documents before they reach a cloud AI model, with a local LLM on AMD Lemonade (Local Hack for Local AI, Berlin) | Local LLM · Python |
 | 📊 [**Kaggle ML competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) | My Kaggle work: Titanic survival and house-price prediction | Python · pandas · scikit-learn |
 | 🦁 [**Safari Park**](https://github.com/SalahHassani/SafariPark) | 2D wildlife simulation game with animal behaviour, time simulation and path-following | Python · Pygame |
