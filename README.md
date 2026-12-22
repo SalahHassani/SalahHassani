@@ -48,6 +48,39 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 >
 > **Stack:** Python · FastAPI · SQLCipher · faster-whisper · sentence-transformers · Ollama · Claude API · TypeScript frontend · Tauri
 
+> [!NOTE]
+> ### 🕸️ [CostraMesh](https://github.com/SalahHassani/costramesh): one workspace for people and AI agents
+> *Plan, do and review work together, with a record of what ran and who approved it.*
+>
+> An open-source platform where a mission gets its own protected room, called a sandbox. You set the objective, split it into tasks and assign them to agents. They share evidence, ask questions and submit results, and you decide what gets accepted.
+>
+> - 🤖 **Agent teams:** each agent has its own instructions, permissions and model, and independent tasks run in parallel
+> - ✋ **You stay in control:** pause, resume or stop a mission, approve tool calls, accept or reject each result
+> - 🧾 **Traceable:** shared findings keep their sources, and every tool call leaves a receipt
+> - 🔁 **Durable:** missions, tasks and runs live in PostgreSQL and resume after a restart
+>
+> ![Status](https://img.shields.io/badge/Status-In_progress_·_local_preview-8957E5?style=flat-square)
+> ![Milestones](https://img.shields.io/badge/Milestones-M0_to_M36-F2C94C?style=flat-square)
+> ![License](https://img.shields.io/badge/License-Apache_2.0-555555?style=flat-square)
+>
+> **Stack:** Python · FastAPI · PostgreSQL · JavaScript · Docker · MCP · OpenAI, Anthropic and Ollama models
+
+> [!TIP]
+> ### 💳 [Flowlet](https://github.com/QuantSingularity/Flowlet/tree/shassani): embedded finance platform
+> *My work at QuantSingularity, on the `shassani` branch and not merged yet.*
+>
+> I'm rebuilding the platform around a double-entry ledger, with an operator console on top. It runs on sandbox payments, not real money.
+>
+> - 📒 **Ledger first:** every balance comes from immutable journal postings, in integer minor units
+> - 💸 **Payments:** full lifecycle with duplicate-request protection, review holds, refunds, signed webhooks and reconciliation
+> - 🕵️ **Fraud & compliance:** rule-based fraud decisions that explain themselves, and compliance cases with simulated screening
+> - 🖥️ **Operator console:** 13 responsive screens with role-based access
+>
+> ![Status](https://img.shields.io/badge/Status-In_progress_·_not_merged_yet-8957E5?style=flat-square)
+> ![Release](https://img.shields.io/badge/Flowlet_2.0-Release_1-F2C94C?style=flat-square)
+>
+> **Stack:** Python · Flask · SQLAlchemy · PostgreSQL · React · TypeScript · Docker
+
 ---
 
 ## 🎓 Education
@@ -70,7 +103,7 @@ Data-driven methods, statistical learning, machine learning and AI, with a focus
 **During my master's**
 - 🥇 1st place, TU Berlin Machine Learning Hackathon (Dec 2026)
 - 🔬 Research Engineer at QuantSingularity, alongside my studies
-- 🧠 Building Memory Engine, a local-first AI app
+- 🧠 Building Memory Engine, a local-first AI app, and CostraMesh, a shared workspace for people and AI agents
 
 </td>
 <td width="50%" valign="top">
@@ -116,10 +149,11 @@ A broad foundation in computer science and mathematics, from theory to systems a
 Projects:
 [AlphaMind](https://github.com/QuantSingularity/AlphaMind) (quant AI research & paper-trading platform) ·
 [DeltaForge](https://github.com/QuantSingularity/DeltaForge) (multi-strategy crypto & forex system) ·
-[Flowlet](https://github.com/QuantSingularity/Flowlet) (embedded finance platform) ·
+[Flowlet](https://github.com/QuantSingularity/Flowlet/tree/shassani) (embedded finance platform, in progress) ·
 [Multi-Agent Fraud Detection](https://github.com/QuantSingularity/Multi-Agent-AI-Systems-for-Financial-Fraud-Detection)
 
 - On AlphaMind: moved the platform to real delayed market data, added sign-in and per-user paper trading, and made every backtest figure measured or marked N/A
+- On Flowlet: building the double-entry ledger, payments API and operator console (in progress, not merged yet)
 
 <img src="https://img.shields.io/badge/Machine_Learning-5A32A3?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Deep_Learning-5A32A3?style=flat-square" alt="Deep Learning" /> <img src="https://img.shields.io/badge/Python-5A32A3?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Research-5A32A3?style=flat-square" alt="Research" />
 
@@ -290,9 +324,35 @@ A private, local-first <b>digital twin</b> desktop app. You write and talk to it
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🕸️ <a href="https://github.com/SalahHassani/costramesh"><b>CostraMesh</b></a>
+<img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/Open_source-2EA44F?style=flat-square" alt="Open source" />
+
+One workspace where people and AI agents plan, do and review work together. Agents run tasks in parallel, tools need approval, and every result waits for a human review.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" />
+
+<a href="https://github.com/SalahHassani/costramesh"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💳 <a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><b>Flowlet</b></a>
+<img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/QuantSingularity-5A32A3?style=flat-square" alt="QuantSingularity" />
+
+Embedded finance platform on sandbox payments: double-entry ledger, payments, fraud decisions and an operator console. My rebuild is on the <code>shassani</code> branch, not merged yet.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+<a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><img src="https://img.shields.io/badge/My_branch-181717?style=for-the-badge&logo=github&logoColor=white" alt="My branch" /></a> <a href="https://github.com/QuantSingularity/Flowlet/commits/shassani?author=SalahHassani"><img src="https://img.shields.io/badge/My_commits-5A32A3?style=for-the-badge&logo=git&logoColor=white" alt="My commits" /></a>
+
+</td>
+</tr>
+<tr>
 <td colspan="2" valign="top">
 
-### 📈 <a href="https://github.com/QuantSingularity/AlphaMind"><b>AlphaMind</b></a> &nbsp; <img src="https://img.shields.io/badge/Research_Engineer_@_QuantSingularity-5A32A3?style=flat-square" alt="Research Engineer at QuantSingularity" /> <img src="https://img.shields.io/badge/Working_prototype_·_paper_trading-2EA44F?style=flat-square" alt="Working prototype, paper trading" />
+### 📈 <a href="https://github.com/QuantSingularity/AlphaMind"><b>AlphaMind</b></a> &nbsp; <img src="https://img.shields.io/badge/Research_Engineer_@_QuantSingularity-5A32A3?style=flat-square" alt="Research Engineer at QuantSingularity" /> <img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/Paper_trading-555555?style=flat-square" alt="Paper trading" />
 A full-stack quant trading platform: FastAPI backend, React dashboard and React Native app, plus an ML research library (forecasting transformers, RL agents, Bayesian risk). <b>My part (18 commits, merged Dec 2026):</b>
 
 - 📡 Moved the platform from seeded numbers to <b>real delayed market data</b> (Yahoo Finance), with every response naming its source
