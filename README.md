@@ -350,25 +350,6 @@ Embedded finance platform on sandbox payments: double-entry ledger, payments, fr
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-
-### 📈 <a href="https://github.com/QuantSingularity/AlphaMind"><b>AlphaMind</b></a> &nbsp; <img src="https://img.shields.io/badge/Research_Engineer_@_QuantSingularity-5A32A3?style=flat-square" alt="Research Engineer at QuantSingularity" /> <img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/Paper_trading-555555?style=flat-square" alt="Paper trading" />
-A full-stack quant trading platform: FastAPI backend, React dashboard and React Native app, plus an ML research library (forecasting transformers, RL agents, Bayesian risk). <b>My part (18 commits, merged Dec 2026):</b>
-
-- 📡 Moved the platform from seeded numbers to <b>real delayed market data</b> (Yahoo Finance), with every response naming its source
-- 🔐 Added <b>sign-in</b> with users stored in the database and a token on every data endpoint
-- 💼 Built <b>per-user paper trading</b>: fills move cash and positions, valued at the latest feed price
-- 📊 Made every backtest figure <b>measured on real prices or marked N/A</b>, with alpha, beta and reproducible charts
-
-<a href="https://github.com/QuantSingularity/AlphaMind"><img src="https://raw.githubusercontent.com/QuantSingularity/AlphaMind/main/docs/images/homepage.webp" width="100%" alt="AlphaMind home page" /></a>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white" alt="React Native" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-
-<a href="https://github.com/QuantSingularity/AlphaMind"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a> <a href="https://github.com/QuantSingularity/AlphaMind/commits/main?author=SalahHassani"><img src="https://img.shields.io/badge/My_commits-5A32A3?style=for-the-badge&logo=git&logoColor=white" alt="My commits" /></a> <a href="https://github.com/QuantSingularity/AlphaMind#strategy-comparison"><img src="https://img.shields.io/badge/Backtest_results-1F6FEB?style=for-the-badge" alt="Backtest results" /></a>
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🏆 <a href="https://github.com/SalahHassani/SkyVision"><b>SkyVision</b></a>
@@ -425,12 +406,14 @@ Real-time face recognition pipeline: detection, alignment, ArcFace embeddings, s
 </td>
 <td width="50%" valign="top">
 
-### 🌫️ <a href="https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-"><b>Air Quality Monitoring System</b></a>
-FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboard with time-series charts.
+### 📈 <a href="https://github.com/QuantSingularity/AlphaMind"><b>AlphaMind</b></a>
+<img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/QuantSingularity-5A32A3?style=flat-square" alt="QuantSingularity" />
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" /> <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
+Full-stack quant trading platform with an ML research library. I moved it to real delayed market data, added sign-in and per-user paper trading, and made every backtest figure measured or marked N/A (18 commits, merged).
 
-<a href="https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white" alt="React Native" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+
+<a href="https://github.com/QuantSingularity/AlphaMind"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a> <a href="https://github.com/QuantSingularity/AlphaMind/commits/main?author=SalahHassani"><img src="https://img.shields.io/badge/My_commits-5A32A3?style=for-the-badge&logo=git&logoColor=white" alt="My commits" /></a> <a href="https://github.com/QuantSingularity/AlphaMind#strategy-comparison"><img src="https://img.shields.io/badge/Backtest_results-1F6FEB?style=for-the-badge" alt="Backtest results" /></a>
 
 </td>
 </tr>
@@ -442,6 +425,7 @@ FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboar
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🌫️ [**Air Quality Monitoring System**](https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-) | FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboard with time-series charts | FastAPI · Plotly · Mapbox |
 | 🏢 [**Atlantic Budapest**](https://github.com/SalahHassani/atlantic-budapest) | Business website for a Budapest company that helps couriers register as sole proprietors and get onboarded ([live](https://salahhassani.github.io/atlantic-budapest/)) | React · Vite · Tailwind |
 | 🧬 [**Chemoresistance prediction**](https://github.com/SalahHassani/chemoresistance-prediction) | Predicts chemotherapy resistance in cancer cell lines from DNA methylation data; two classifiers compared with 5-fold cross-validated ROC-AUC (FU Berlin coursework) | Python · scikit-learn |
 | 🛡️ **Privacy Avatar** | Local-first app that removes personal data from documents before they reach a cloud AI model, with a local LLM on AMD Lemonade (Local Hack for Local AI, Berlin) | Local LLM · Python |
