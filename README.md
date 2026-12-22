@@ -31,7 +31,7 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 ## 🚧 Currently building
 
 > [!IMPORTANT]
-> ### 🧠 Memory Engine: a private, local-first digital twin
+> ### 🧠 [Memory Engine](https://github.com/SalahHassani/memory-engine): a private, local-first digital twin
 > *Talk to it for 5 minutes a day. It remembers, it learns, it grows, and it never leaves your computer.*
 >
 > A desktop app that you write and talk to every day. It remembers your life, learns how you talk and becomes a little more "you" over time. Everything stays on your own machine, encrypted.
@@ -44,7 +44,7 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 >
 > ![Status](https://img.shields.io/badge/Status-v0.6_·_Phase_6_of_8-8957E5?style=flat-square)
 > ![Next](https://img.shields.io/badge/Next-Fine--tuning_my_own_model-F2C94C?style=flat-square)
-> ![Repo](https://img.shields.io/badge/Repo-Private_for_now-555555?style=flat-square)
+> ![Repo](https://img.shields.io/badge/Repo-Public-555555?style=flat-square)
 >
 > **Stack:** Python · FastAPI · SQLCipher · faster-whisper · sentence-transformers · Ollama · Claude API · TypeScript frontend · Tauri
 
@@ -316,36 +316,30 @@ A European travel and relocation startup I co-founded with two partners. We help
 <tr>
 <td colspan="2" valign="top">
 
-### ⭐ 🧠 Memory Engine &nbsp; <img src="https://img.shields.io/badge/Flagship-F2C94C?style=flat-square" alt="Flagship" /> <img src="https://img.shields.io/badge/In_progress_·_v0.6-8957E5?style=flat-square" alt="In progress · v0.6" /> <img src="https://img.shields.io/badge/Private_repo-555555?style=flat-square" alt="Private repo" />
+### ⭐ 🧠 <a href="https://github.com/SalahHassani/memory-engine"><b>Memory Engine</b></a> &nbsp; <img src="https://img.shields.io/badge/Flagship-F2C94C?style=flat-square" alt="Flagship" /> <img src="https://img.shields.io/badge/In_progress_·_v0.6-8957E5?style=flat-square" alt="In progress · v0.6" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" />
 A private, local-first <b>digital twin</b> desktop app. You write and talk to it a few minutes a day; it remembers your life, learns how you talk and grows a little more "you", with everything encrypted on your own machine. Local speech-to-text, meaning-based search, memory you confirm, and a reviewed dataset in your own words for fine-tuning a personal model later.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLCipher-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLCipher" /> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLCipher-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLCipher" /> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" /> <a href="https://github.com/SalahHassani/memory-engine"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 🕸️ <a href="https://github.com/SalahHassani/costramesh"><b>CostraMesh</b></a>
-<img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/Open_source-2EA44F?style=flat-square" alt="Open source" />
+### 🕸️ <a href="https://github.com/SalahHassani/costramesh"><b>CostraMesh</b></a> &nbsp; <img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> <img src="https://img.shields.io/badge/Open_source-555555?style=flat-square" alt="Open source" />
+An open-source workspace where <b>people and AI agents</b> plan, do and review work together. Each mission gets its own protected sandbox: you split the objective into tasks, agents work on them in parallel, message each other and share evidence with its sources, and you approve tools and accept or reject every result. Runs are saved in PostgreSQL, so work resumes after a restart. Milestones M0 to M36 are in the repo as a local preview.
 
-One workspace where people and AI agents plan, do and review work together. Agents run tasks in parallel, tools need approval, and every result waits for a human review.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" />
-
-<a href="https://github.com/SalahHassani/costramesh"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" /> <a href="https://github.com/SalahHassani/costramesh"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-### 💳 <a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><b>Flowlet</b></a>
-<img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/QuantSingularity-5A32A3?style=flat-square" alt="QuantSingularity" />
+### 💳 <a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><b>Flowlet</b></a> &nbsp; <img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/QuantSingularity-5A32A3?style=flat-square" alt="QuantSingularity" />
+An <b>embedded finance platform</b> I am rebuilding at QuantSingularity around a double-entry ledger: payments with duplicate-request protection, refunds and reconciliation, fraud decisions that explain themselves, compliance cases, versioned workflows, signed webhooks and a 13-screen operator console for desktop and phone. It runs on sandbox payments, not real money. My work is on the <code>shassani</code> branch, not merged yet.
 
-Embedded finance platform on sandbox payments: double-entry ledger, payments, fraud decisions and an operator console. My rebuild is on the <code>shassani</code> branch, not merged yet.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-
-<a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><img src="https://img.shields.io/badge/My_branch-181717?style=for-the-badge&logo=github&logoColor=white" alt="My branch" /></a> <a href="https://github.com/QuantSingularity/Flowlet/commits/shassani?author=SalahHassani"><img src="https://img.shields.io/badge/My_commits-5A32A3?style=for-the-badge&logo=git&logoColor=white" alt="My commits" /></a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><img src="https://img.shields.io/badge/My_branch-181717?style=flat-square&logo=github&logoColor=white" alt="My branch" /></a> <a href="https://github.com/QuantSingularity/Flowlet/commits/shassani?author=SalahHassani"><img src="https://img.shields.io/badge/My_commits-5A32A3?style=flat-square&logo=git&logoColor=white" alt="My commits" /></a>
 
 </td>
 </tr>
@@ -353,6 +347,8 @@ Embedded finance platform on sandbox payments: double-entry ledger, payments, fr
 <td width="50%" valign="top">
 
 ### 🏆 <a href="https://github.com/SalahHassani/SkyVision"><b>SkyVision</b></a>
+<img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" />
+
 Cloud-type classification from 180° sky camera images. <b>1st place</b> out of 25 teams at TU Berlin's ML Hackathon, <b>93.8% Macro-F1</b>.
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/CLIP-412991?style=flat-square" alt="CLIP" /> <img src="https://img.shields.io/badge/DINOv2-0467DF?style=flat-square" alt="DINOv2" /> <img src="https://img.shields.io/badge/SigLIP-4285F4?style=flat-square" alt="SigLIP" /> <img src="https://img.shields.io/badge/ConvNeXt-555555?style=flat-square" alt="ConvNeXt" />
@@ -363,6 +359,8 @@ Cloud-type classification from 180° sky camera images. <b>1st place</b> out of 
 <td width="50%" valign="top">
 
 ### 🎨 <a href="https://github.com/SalahHassani/THESIS_PROJECT"><b>Comic Generation Platform</b></a>
+<img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" />
+
 BSc thesis: turns written stories into comic panels with consistent characters, served through a web app.
 
 <img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" alt="Stable Diffusion" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -375,6 +373,8 @@ BSc thesis: turns written stories into comic panels with consistent characters, 
 <td width="50%" valign="top">
 
 ### 🤝 <a href="https://github.com/SalahHassani/human-ai-decision-platform"><b>Human–AI Decision Platform</b></a>
+<img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" />
+
 Research app for multi-round human–AI group decisions, with real-time discussion, live voting and session tracking.
 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/WebSockets-555555?style=flat-square" alt="WebSockets" />
@@ -385,6 +385,8 @@ Research app for multi-round human–AI group decisions, with real-time discussi
 <td width="50%" valign="top">
 
 ### 🧪 <a href="https://github.com/SalahHassani/human-ai-interaction-lab"><b>Human–AI Interaction Lab</b></a>
+<img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" />
+
 Web platform for interactive human–AI research workflows: participant sessions, AI-assisted tasks and data inspection.
 
 <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
@@ -397,7 +399,9 @@ Web platform for interactive human–AI research workflows: participant sessions
 <td width="50%" valign="top">
 
 ### 🔐 <a href="https://github.com/SalahHassani/biometric-system"><b>Biometric Access System</b></a>
-Real-time face recognition pipeline: detection, alignment, ArcFace embeddings, storage and matching.
+<img src="https://img.shields.io/badge/Prototype-D97706?style=flat-square" alt="Prototype" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" />
+
+Real-time face recognition from webcam or images. It detects and aligns each face, turns it into a 512-dimension ArcFace embedding, enrols people in a local SQLite database and matches new faces by cosine similarity.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/ArcFace-555555?style=flat-square" alt="ArcFace" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
 
@@ -423,14 +427,14 @@ Full-stack quant trading platform with an ML research library. I moved it to rea
 <summary><b>More projects</b></summary>
 <br />
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🌫️ [**Air Quality Monitoring System**](https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-) | FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboard with time-series charts | FastAPI · Plotly · Mapbox |
-| 🏢 [**Atlantic Budapest**](https://github.com/SalahHassani/atlantic-budapest) | Business website for a Budapest company that helps couriers register as sole proprietors and get onboarded ([live](https://salahhassani.github.io/atlantic-budapest/)) | React · Vite · Tailwind |
-| 🧬 [**Chemoresistance prediction**](https://github.com/SalahHassani/chemoresistance-prediction) | Predicts chemotherapy resistance in cancer cell lines from DNA methylation data; two classifiers compared with 5-fold cross-validated ROC-AUC (FU Berlin coursework) | Python · scikit-learn |
-| 🛡️ **Privacy Avatar** | Local-first app that removes personal data from documents before they reach a cloud AI model, with a local LLM on AMD Lemonade (Local Hack for Local AI, Berlin) | Local LLM · Python |
-| 📊 [**Kaggle ML competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) | My Kaggle work: Titanic survival and house-price prediction | Python · pandas · scikit-learn |
-| 🦁 [**Safari Park**](https://github.com/SalahHassani/SafariPark) | 2D wildlife simulation game with animal behaviour, time simulation and path-following | Python · Pygame |
+| Project | Status | What it does | Stack |
+|---|---|---|---|
+| 🌫️ [**Air Quality Monitoring System**](https://github.com/SalahHassani/Air-Quality-Monitoring-System-AQMS-) | <img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> | FastAPI backend that cleans 100k+ sensor readings and serves a live map dashboard with time-series charts | FastAPI · Plotly · Mapbox |
+| 🏢 [**Atlantic Budapest**](https://github.com/SalahHassani/atlantic-budapest) | <img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> | Business website for a Budapest company that helps couriers register as sole proprietors and get onboarded ([live](https://salahhassani.github.io/atlantic-budapest/)) | React · Vite · Tailwind |
+| 🧬 [**Chemoresistance prediction**](https://github.com/SalahHassani/chemoresistance-prediction) | <img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> | Predicts chemotherapy resistance in cancer cell lines from DNA methylation data; two classifiers compared with 5-fold cross-validated ROC-AUC (FU Berlin coursework) | Python · scikit-learn |
+| 🛡️ **Privacy Avatar** | <img src="https://img.shields.io/badge/Prototype-D97706?style=flat-square" alt="Prototype" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> | Local-first app that removes personal data from documents before they reach a cloud AI model, with a local LLM on AMD Lemonade (Local Hack for Local AI, Berlin) | Local LLM · Python |
+| 📊 [**Kaggle ML competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) | <img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> | My Kaggle work: Titanic survival and house-price prediction | Python · pandas · scikit-learn |
+| 🦁 [**Safari Park**](https://github.com/SalahHassani/SafariPark) | <img src="https://img.shields.io/badge/Complete-2EA44F?style=flat-square" alt="Complete" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> | 2D wildlife simulation game with animal behaviour, time simulation and path-following | Python · Pygame |
 
 </details>
 
@@ -440,8 +444,8 @@ Full-stack quant trading platform with an ML research library. I moved it to rea
 | Repository | Description | Language | Last update |
 |---|---|---|---|
 | [**costramesh**](https://github.com/SalahHassani/costramesh) | CostraMesh — shared sandboxes for humans and agents | Python | 2026-12-22 |
+| [**memory-engine**](https://github.com/SalahHassani/memory-engine) |  | Python | 2026-12-20 |
 | [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-19 |
-| [**salahhassani.github.io**](https://github.com/SalahHassani/salahhassani.github.io) |  | CSS | 2026-12-19 |
 | [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
 | [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
 | [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
