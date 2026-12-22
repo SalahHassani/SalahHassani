@@ -443,12 +443,12 @@ Full-stack quant trading platform with an ML research library. I moved it to rea
 <!-- RECENT_PROJECTS:START -->
 | Repository | Description | Language | Last update |
 |---|---|---|---|
-| [**costramesh**](https://github.com/SalahHassani/costramesh) | CostraMesh — shared sandboxes for humans and agents | Python | 2026-12-22 |
-| [**memory-engine**](https://github.com/SalahHassani/memory-engine) |  | Python | 2026-12-20 |
-| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) |  | JavaScript | 2026-12-19 |
-| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) |  | Jupyter Notebook | 2026-12-15 |
-| [**SkyVision**](https://github.com/SalahHassani/SkyVision) |  | Jupyter Notebook | 2026-12-13 |
-| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) |  | TypeScript | 2026-11-30 |
+| [**MyPortfolio**](https://github.com/SalahHassani/MyPortfolio) | My personal portfolio website with projects, research, experience and skills in data science, AI and full-stack development. React, Vite, Tailwind CSS. | JavaScript | 2026-12-22 |
+| [**costramesh**](https://github.com/SalahHassani/costramesh) | Open-source workspace where people and AI agents plan, do and review work together in shared sandboxes, with parallel tasks, tool approvals and a record of every run. Python, FastAPI, PostgreSQL. | Python | 2026-12-22 |
+| [**memory-engine**](https://github.com/SalahHassani/memory-engine) | Private, local-first digital twin desktop app. It remembers your journal, learns how you write and keeps everything encrypted on your own computer. Python, FastAPI, SQLCipher, Whisper, Tauri. | Python | 2026-12-20 |
+| [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) | Notebooks for Kaggle's Titanic, House Prices and Housing Prices competitions, from data exploration and feature engineering to tuned models. scikit-learn, XGBoost, LightGBM. | Jupyter Notebook | 2026-12-15 |
+| [**SkyVision**](https://github.com/SalahHassani/SkyVision) | Cloud-type classification from 180° all-sky camera images using an ensemble of pretrained vision models. Winning team project of the TU Berlin ML Hackathon 2026. PyTorch. | Jupyter Notebook | 2026-12-13 |
+| [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) | Website builder with project pages, a blank canvas and an adjustable grid overlay. Voice-driven editing and AI code generation are the next planned part. Next.js, TypeScript. | TypeScript | 2026-11-30 |
 
 _Updated automatically on 2026-12-22._
 <!-- RECENT_PROJECTS:END -->
