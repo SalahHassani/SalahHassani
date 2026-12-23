@@ -450,7 +450,7 @@ Full-stack quant trading platform with an ML research library. I moved it to rea
 | [**SkyVision**](https://github.com/SalahHassani/SkyVision) | Cloud-type classification from 180° all-sky camera images using an ensemble of pretrained vision models. Winning team project of the TU Berlin ML Hackathon 2026. PyTorch. | Jupyter Notebook | 2026-12-13 |
 | [**voice-driven-website-builder**](https://github.com/SalahHassani/voice-driven-website-builder) | Website builder with project pages, a blank canvas and an adjustable grid overlay. Voice-driven editing and AI code generation are the next planned part. Next.js, TypeScript. | TypeScript | 2026-11-30 |
 
-_Updated automatically on 2026-12-22._
+_Updated automatically on 2026-12-23._
 <!-- RECENT_PROJECTS:END -->
 
 ---
