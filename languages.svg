@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="165" viewBox="0 0 350 165">
+<rect x="0.5" y="0.5" rx="4.5" width="349" height="164" fill="#FFFEFE" stroke="#E4E2E2"/>
+<text x="25" y="35" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-weight:600;font-size:18px" fill="#8250DF">Most Used Languages</text>
+<text x="25" y="52" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-weight:400;font-size:10px" fill="#8B949E">by number of repositories</text>
+<svg x="25" y="62" width="300" height="8"><mask id="m"><rect width="300" height="8" rx="4" fill="#fff"/></mask><g mask="url(#m)"><rect x="0.00" y="0" width="110.53" height="8" fill="#3572A5"/><rect x="110.53" y="0" width="78.95" height="8" fill="#DA5B0B"/><rect x="189.47" y="0" width="47.37" height="8" fill="#f1e05a"/><rect x="236.84" y="0" width="47.37" height="8" fill="#3178c6"/><rect x="284.21" y="0" width="15.79" height="8" fill="#663399"/></g></svg>
+<g transform="translate(25,84)">
+<g transform="translate(0,0)">
+  <circle cx="5" cy="6" r="5" fill="#3572A5"/>
+  <text x="15" y="10" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-weight:400;font-size:11px" fill="#434D58">Python 36.8%</text>
+</g>
+<g transform="translate(150,0)">
+  <circle cx="5" cy="6" r="5" fill="#DA5B0B"/>
+  <text x="15" y="10" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-weight:400;font-size:11px" fill="#434D58">Jupyter Notebook 26.3%</text>
+</g>
+<g transform="translate(0,25)">
+  <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
+  <text x="15" y="10" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-weight:400;font-size:11px" fill="#434D58">JavaScript 15.8%</text>
+</g>
+<g transform="translate(150,25)">
+  <circle cx="5" cy="6" r="5" fill="#3178c6"/>
+  <text x="15" y="10" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-weight:400;font-size:11px" fill="#434D58">TypeScript 15.8%</text>
+</g>
+<g transform="translate(0,50)">
+  <circle cx="5" cy="6" r="5" fill="#663399"/>
+  <text x="15" y="10" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-weight:400;font-size:11px" fill="#434D58">CSS 5.3%</text>
+</g>
+</g>
+</svg>
