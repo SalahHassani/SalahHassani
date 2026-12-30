@@ -216,7 +216,7 @@ Projects:
 
 ---
 
-## 📄 Research & papers
+## 📄 Research Papers, Articles & Thesis
 
 <table>
 <tr>
