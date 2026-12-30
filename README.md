@@ -218,12 +218,28 @@ Projects:
 
 ## 📄 Research & papers
 
-| Title | Link |
-| :--- | :--- |
-| **Emerging Slaves: How Power over AI Becomes Power over People** | [ResearchGate](https://www.researchgate.net/publication/419908425_Emerging_Slaves_How_Power_over_AI_Becomes_Power_over_People) |
-| **Web-Based Automated Comic Generation From Text (Single Character Focus)** | [ResearchGate](https://www.researchgate.net/publication/419419194_Web-Based_Automated_Comic_Generation_From_Text_Single_Character_Focus) |
-| **Consciousness Emerging from Complexity** | *Coming soon* |
-| **The Parallel Evolution of Intelligence** | *Coming soon* |
+<table>
+<tr>
+<th align="left" width="800">Title</th>
+<th align="left" width="200">Link</th>
+</tr>
+<tr>
+<td><b>Emerging Slaves: How Power over AI Becomes Power over People</b></td>
+<td><a href="https://www.researchgate.net/publication/419908425_Emerging_Slaves_How_Power_over_AI_Becomes_Power_over_People">ResearchGate</a></td>
+</tr>
+<tr>
+<td><b>Web-Based Automated Comic Generation From Text (Single Character Focus)</b></td>
+<td><a href="https://www.researchgate.net/publication/419419194_Web-Based_Automated_Comic_Generation_From_Text_Single_Character_Focus">ResearchGate</a></td>
+</tr>
+<tr>
+<td><b>Consciousness Emerging from Complexity</b></td>
+<td><i>Coming soon</i></td>
+</tr>
+<tr>
+<td><b>The Parallel Evolution of Intelligence</b></td>
+<td><i>Coming soon</i></td>
+</tr>
+</table>
 
 ---
 
