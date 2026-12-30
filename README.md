@@ -216,6 +216,17 @@ Projects:
 
 ---
 
+## 📄 Research & papers
+
+| Title | Link |
+| :--- | :--- |
+| **Emerging Slaves: How Power over AI Becomes Power over People** | [ResearchGate](https://www.researchgate.net/publication/419908425_Emerging_Slaves_How_Power_over_AI_Becomes_Power_over_People) |
+| **Web-Based Automated Comic Generation From Text (Single Character Focus)** | [ResearchGate](https://www.researchgate.net/publication/419419194_Web-Based_Automated_Comic_Generation_From_Text_Single_Character_Focus) |
+| **Consciousness Emerging from Complexity** | *Coming soon* |
+| **The Parallel Evolution of Intelligence** | *Coming soon* |
+
+---
+
 ## 🌍 Building: SchengeN Routes
 
 <table>
