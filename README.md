@@ -280,9 +280,7 @@ A European travel and relocation startup I co-founded with two partners. We help
 
 ---
 
-## 🚀 Featured projects
-
-### 🚧 In progress
+## 🚧 Currently building
 
 > [!IMPORTANT]
 > ### ⭐ 🧠 [Memory Engine](https://github.com/SalahHassani/memory-engine): a private, local-first digital twin
@@ -337,7 +335,26 @@ A European travel and relocation startup I co-founded with two partners. We help
 >
 > **Stack:** Python · Flask · SQLAlchemy · PostgreSQL · React · TypeScript · Docker
 
-### ✅ Completed and prototypes
+> [!NOTE]
+> ### 🌌 Infinity: an endless universe you can explore
+> *From the inside of an atom to clusters of galaxies. Its heart is Alpha World, the real Earth through time.*
+>
+> A desktop program that takes you from the birth of the Earth to today: molten rock, the first sea, ice from pole to pole, green land and drifting continents.
+>
+> - 🌍 **Real Earth:** measured heights, 75,000 places you can find by name, and one camera flight from orbit to the ground
+> - ⏳ **4.5 billion years:** a dial through time that waits at the great moments, and marks each value as measured, concluded or guessed
+> - 🦐 **Living worlds:** cells and trilobites that feed, breed and die in a sea of their time
+> - 💾 **Worlds you can keep:** save one, go back in it, branch from its past or replay it with the same result
+>
+> ![Status](https://img.shields.io/badge/Status-In_progress_·_release_0.2-8957E5?style=flat-square)
+> ![Milestones](https://img.shields.io/badge/Milestones-39_of_442-F2C94C?style=flat-square)
+> ![Repo](https://img.shields.io/badge/Repo-Private-555555?style=flat-square)
+>
+> **Stack:** Rust · WESL shaders · Python · runs on Linux, Windows and Mac
+
+---
+
+## 🚀 Featured projects
 
 <table>
 <tr>
