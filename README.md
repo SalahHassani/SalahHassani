@@ -100,11 +100,6 @@ Data-driven methods, statistical learning, machine learning and AI, with a focus
 **Focus areas**<br />
 <img src="https://img.shields.io/badge/Statistical_Learning-004659?style=flat-square" alt="Statistical Learning" /> <img src="https://img.shields.io/badge/Machine_Learning-004659?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Deep_Learning-004659?style=flat-square" alt="Deep Learning" /> <img src="https://img.shields.io/badge/Computer_Vision-004659?style=flat-square" alt="Computer Vision" /> <img src="https://img.shields.io/badge/Artificial_Intelligence-004659?style=flat-square" alt="Artificial Intelligence" />
 
-**During my master's**
-- 🥇 1st place, TU Berlin Machine Learning Hackathon (Dec 2026)
-- 🔬 Research Engineer at QuantSingularity, alongside my studies
-- 🧠 Building Memory Engine, a local-first AI app, and CostraMesh, a shared workspace for people and AI agents
-
 </td>
 <td width="50%" valign="top">
 
@@ -120,7 +115,6 @@ A broad foundation in computer science and mathematics, from theory to systems a
 <img src="https://img.shields.io/badge/Algorithms_%26_Data_Structures-1F3A68?style=flat-square" alt="Algorithms & Data Structures" /> <img src="https://img.shields.io/badge/Linear_Algebra-1F3A68?style=flat-square" alt="Linear Algebra" /> <img src="https://img.shields.io/badge/Probability-1F3A68?style=flat-square" alt="Probability" /> <img src="https://img.shields.io/badge/Discrete_Math-1F3A68?style=flat-square" alt="Discrete Math" /> <img src="https://img.shields.io/badge/OOP-1F3A68?style=flat-square" alt="OOP" /> <img src="https://img.shields.io/badge/Functional_Programming-1F3A68?style=flat-square" alt="Functional Programming" /> <img src="https://img.shields.io/badge/Databases-1F3A68?style=flat-square" alt="Databases" /> <img src="https://img.shields.io/badge/Operating_Systems-1F3A68?style=flat-square" alt="Operating Systems" /> <img src="https://img.shields.io/badge/Machine_Learning-1F3A68?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Cryptography-1F3A68?style=flat-square" alt="Cryptography" /> <img src="https://img.shields.io/badge/Networks-1F3A68?style=flat-square" alt="Networks" />
 
 **Highlights**
-- 🎓 Stipendium Hungaricum scholar (Hungarian Government scholarship)
 - 📄 Thesis: consistent comic generation with Stable Diffusion · [code](https://github.com/SalahHassani/THESIS_PROJECT) · [ResearchGate](https://www.researchgate.net/profile/Salah-Uddin-38)
 - 🌍 Represented Hungary in the Erasmus+ youth project "Debatable me" (Romania)
 
@@ -228,12 +222,8 @@ Projects:
 <td><a href="https://www.researchgate.net/publication/419908425_Emerging_Slaves_How_Power_over_AI_Becomes_Power_over_People">ResearchGate</a></td>
 </tr>
 <tr>
-<td><b>Web-Based Automated Comic Generation From Text (Single Character Focus)</b></td>
-<td><a href="https://www.researchgate.net/publication/419419194_Web-Based_Automated_Comic_Generation_From_Text_Single_Character_Focus">ResearchGate</a></td>
-</tr>
-<tr>
-<td><b>Consistency in Image Generation</b> (comic generation with Stable Diffusion)<br /><sub>BSc thesis, Eötvös Loránd University, 2025</sub></td>
-<td><a href="https://www.researchgate.net/profile/Salah-Uddin-38">ResearchGate</a> · <a href="https://github.com/SalahHassani/THESIS_PROJECT">Code</a></td>
+<td><b>Web-Based Automated Comic Generation From Text (Single Character Focus)</b><br /><sub>BSc thesis, Eötvös Loránd University, 2025 · consistency in image generation with Stable Diffusion</sub></td>
+<td><a href="https://www.researchgate.net/publication/419419194_Web-Based_Automated_Comic_Generation_From_Text_Single_Character_Focus">ResearchGate</a> · <a href="https://github.com/SalahHassani/THESIS_PROJECT">Code</a></td>
 </tr>
 <tr>
 <td><b>Consciousness Emerging from Complexity</b></td>
@@ -527,7 +517,7 @@ _Updated automatically on 2026-12-31._
 
 ## 🏅 Honors & awards
 
-- 🥇 **1st Place, TU Berlin Machine Learning Hackathon 2026**: out of 25 teams (100+ participants), Chair of AI and Land Use Change
+- 🥇 **1st Place, TU Berlin Machine Learning Hackathon 2026** (December): out of 25 teams (100+ participants), Chair of AI and Land Use Change
 - 🎓 **Stipendium Hungaricum Scholar**: Hungarian Government scholarship for my BSc at ELTE
 
 ## 🗣️ Languages
@@ -536,11 +526,3 @@ _Updated automatically on 2026-12-31._
 ![Urdu](https://img.shields.io/badge/Urdu-National_language-1F6FEB?style=flat-square)
 ![English](https://img.shields.io/badge/English-Full_professional-2EA44F?style=flat-square)
 ![German](https://img.shields.io/badge/German-Elementary_(learning)-F2C94C?style=flat-square)
-
----
-
-<div align="center">
-
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/salah-uddin-539147256) · [LeetCode](https://leetcode.com/u/SHassani/) · [Portfolio](https://salahhassani.github.io/MyPortfolio/) · [ResearchGate](https://www.researchgate.net/profile/Salah-Uddin-38) · [SchengeN Routes](https://schengen-routes.vercel.app)
-
-</div>
