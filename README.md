@@ -28,61 +28,6 @@ I'm an **MSc Data Science** student at **Freie Universität Berlin** with a BSc 
 
 ---
 
-## 🚧 Currently building
-
-> [!IMPORTANT]
-> ### 🧠 [Memory Engine](https://github.com/SalahHassani/memory-engine): a private, local-first digital twin
-> *Talk to it for 5 minutes a day. It remembers, it learns, it grows, and it never leaves your computer.*
->
-> A desktop app that you write and talk to every day. It remembers your life, learns how you talk and becomes a little more "you" over time. Everything stays on your own machine, encrypted.
->
-> - 🔐 **Privacy first:** encrypted database and media vault, localhost-only server, redaction of personal data before any AI call, and a log of everything that was sent
-> - 🎙️ **Local AI:** Whisper speech-to-text, local embeddings for meaning-based search, and Ollama models for training data
-> - 🧩 **Memory you control:** facts are only suggested until you confirm them, with full history
-> - 📊 **Twin dataset:** your entries become reviewed training examples in your own words, scored by a blind "Twin Test"
-> - 🖥️ **Desktop app** with a timeline, weekly insights, a file organizer and a security guard
->
-> ![Status](https://img.shields.io/badge/Status-v0.6_·_Phase_6_of_8-8957E5?style=flat-square)
-> ![Next](https://img.shields.io/badge/Next-Fine--tuning_my_own_model-F2C94C?style=flat-square)
-> ![Repo](https://img.shields.io/badge/Repo-Public-555555?style=flat-square)
->
-> **Stack:** Python · FastAPI · SQLCipher · faster-whisper · sentence-transformers · Ollama · Claude API · TypeScript frontend · Tauri
-
-> [!NOTE]
-> ### 🕸️ [CostraMesh](https://github.com/SalahHassani/costramesh): one workspace for people and AI agents
-> *Plan, do and review work together, with a record of what ran and who approved it.*
->
-> An open-source platform where a mission gets its own protected room, called a sandbox. You set the objective, split it into tasks and assign them to agents. They share evidence, ask questions and submit results, and you decide what gets accepted.
->
-> - 🤖 **Agent teams:** each agent has its own instructions, permissions and model, and independent tasks run in parallel
-> - ✋ **You stay in control:** pause, resume or stop a mission, approve tool calls, accept or reject each result
-> - 🧾 **Traceable:** shared findings keep their sources, and every tool call leaves a receipt
-> - 🔁 **Durable:** missions, tasks and runs live in PostgreSQL and resume after a restart
->
-> ![Status](https://img.shields.io/badge/Status-In_progress_·_local_preview-8957E5?style=flat-square)
-> ![Milestones](https://img.shields.io/badge/Milestones-M0_to_M36-F2C94C?style=flat-square)
-> ![License](https://img.shields.io/badge/License-Apache_2.0-555555?style=flat-square)
->
-> **Stack:** Python · FastAPI · PostgreSQL · JavaScript · Docker · MCP · OpenAI, Anthropic and Ollama models
-
-> [!TIP]
-> ### 💳 [Flowlet](https://github.com/QuantSingularity/Flowlet/tree/shassani): embedded finance platform
-> *My work at QuantSingularity, on the `shassani` branch and not merged yet.*
->
-> I'm rebuilding the platform around a double-entry ledger, with an operator console on top. It runs on sandbox payments, not real money.
->
-> - 📒 **Ledger first:** every balance comes from immutable journal postings, in integer minor units
-> - 💸 **Payments:** full lifecycle with duplicate-request protection, review holds, refunds, signed webhooks and reconciliation
-> - 🕵️ **Fraud & compliance:** rule-based fraud decisions that explain themselves, and compliance cases with simulated screening
-> - 🖥️ **Operator console:** 13 responsive screens with role-based access
->
-> ![Status](https://img.shields.io/badge/Status-In_progress_·_not_merged_yet-8957E5?style=flat-square)
-> ![Release](https://img.shields.io/badge/Flowlet_2.0-Release_1-F2C94C?style=flat-square)
->
-> **Stack:** Python · Flask · SQLAlchemy · PostgreSQL · React · TypeScript · Docker
-
----
-
 ## 🎓 Education
 
 <table>
@@ -337,37 +282,64 @@ A European travel and relocation startup I co-founded with two partners. We help
 
 ## 🚀 Featured projects
 
+### 🚧 In progress
+
+> [!IMPORTANT]
+> ### ⭐ 🧠 [Memory Engine](https://github.com/SalahHassani/memory-engine): a private, local-first digital twin
+> *Talk to it for 5 minutes a day. It remembers, it learns, it grows, and it never leaves your computer.*
+>
+> A desktop app that you write and talk to every day. It remembers your life, learns how you talk and becomes a little more "you" over time. Everything stays on your own machine, encrypted.
+>
+> - 🔐 **Privacy first:** encrypted database and media vault, localhost-only server, redaction of personal data before any AI call, and a log of everything that was sent
+> - 🎙️ **Local AI:** Whisper speech-to-text, local embeddings for meaning-based search, and Ollama models for training data
+> - 🧩 **Memory you control:** facts are only suggested until you confirm them, with full history
+> - 📊 **Twin dataset:** your entries become reviewed training examples in your own words, scored by a blind "Twin Test"
+> - 🖥️ **Desktop app** with a timeline, weekly insights, a file organizer and a security guard
+>
+> ![Flagship](https://img.shields.io/badge/Flagship-F2C94C?style=flat-square)
+> ![Status](https://img.shields.io/badge/Status-In_progress_·_v0.6_·_Phase_6_of_8-8957E5?style=flat-square)
+> ![Next](https://img.shields.io/badge/Next-Fine--tuning_my_own_model-F2C94C?style=flat-square)
+> ![Repo](https://img.shields.io/badge/Repo-Public-555555?style=flat-square)
+>
+> **Stack:** Python · FastAPI · SQLCipher · faster-whisper · sentence-transformers · Ollama · Claude API · TypeScript frontend · Tauri
+
+> [!NOTE]
+> ### 🕸️ [CostraMesh](https://github.com/SalahHassani/costramesh): one workspace for people and AI agents
+> *Plan, do and review work together, with a record of what ran and who approved it.*
+>
+> An open-source platform where a mission gets its own protected room, called a sandbox. You set the objective, split it into tasks and assign them to agents. They share evidence, ask questions and submit results, and you decide what gets accepted.
+>
+> - 🤖 **Agent teams:** each agent has its own instructions, permissions and model, and independent tasks run in parallel
+> - ✋ **You stay in control:** pause, resume or stop a mission, approve tool calls, accept or reject each result
+> - 🧾 **Traceable:** shared findings keep their sources, and every tool call leaves a receipt
+> - 🔁 **Durable:** missions, tasks and runs live in PostgreSQL and resume after a restart
+>
+> ![Status](https://img.shields.io/badge/Status-In_progress_·_local_preview-8957E5?style=flat-square)
+> ![Milestones](https://img.shields.io/badge/Milestones-M0_to_M36-F2C94C?style=flat-square)
+> ![License](https://img.shields.io/badge/License-Apache_2.0-555555?style=flat-square)
+>
+> **Stack:** Python · FastAPI · PostgreSQL · JavaScript · Docker · MCP · OpenAI, Anthropic and Ollama models
+
+> [!TIP]
+> ### 💳 [Flowlet](https://github.com/QuantSingularity/Flowlet/tree/shassani): embedded finance platform
+> *My work at QuantSingularity, on the `shassani` branch and not merged yet.*
+>
+> I'm rebuilding the platform around a double-entry ledger, with an operator console on top. It runs on sandbox payments, not real money.
+>
+> - 📒 **Ledger first:** every balance comes from immutable journal postings, in integer minor units
+> - 💸 **Payments:** full lifecycle with duplicate-request protection, review holds, refunds, signed webhooks and reconciliation
+> - 🕵️ **Fraud & compliance:** rule-based fraud decisions that explain themselves, and compliance cases with simulated screening
+> - 🖥️ **Operator console:** 13 screens for desktop and phone with role-based access, plus versioned workflows
+>
+> ![Status](https://img.shields.io/badge/Status-In_progress_·_not_merged_yet-8957E5?style=flat-square)
+> ![Release](https://img.shields.io/badge/Flowlet_2.0-Release_1-F2C94C?style=flat-square)
+> [![My commits](https://img.shields.io/badge/My_commits-5A32A3?style=flat-square&logo=git&logoColor=white)](https://github.com/QuantSingularity/Flowlet/commits/shassani?author=SalahHassani)
+>
+> **Stack:** Python · Flask · SQLAlchemy · PostgreSQL · React · TypeScript · Docker
+
+### ✅ Completed and prototypes
+
 <table>
-<tr>
-<td colspan="2" valign="top">
-
-### ⭐ 🧠 <a href="https://github.com/SalahHassani/memory-engine"><b>Memory Engine</b></a> &nbsp; <img src="https://img.shields.io/badge/Flagship-F2C94C?style=flat-square" alt="Flagship" /> <img src="https://img.shields.io/badge/In_progress_·_v0.6-8957E5?style=flat-square" alt="In progress · v0.6" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" />
-A private, local-first <b>digital twin</b> desktop app. You write and talk to it a few minutes a day; it remembers your life, learns how you talk and grows a little more "you", with everything encrypted on your own machine. Local speech-to-text, meaning-based search, memory you confirm, and a reviewed dataset in your own words for fine-tuning a personal model later.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLCipher-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLCipher" /> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" /> <a href="https://github.com/SalahHassani/memory-engine"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🕸️ <a href="https://github.com/SalahHassani/costramesh"><b>CostraMesh</b></a> &nbsp; <img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/SHassani-1F6FEB?style=flat-square" alt="SHassani" /> <img src="https://img.shields.io/badge/Open_source-555555?style=flat-square" alt="Open source" />
-An open-source workspace where <b>people and AI agents</b> plan, do and review work together. Each mission gets its own protected sandbox: you split the objective into tasks, agents work on them in parallel, message each other and share evidence with its sources, and you approve tools and accept or reject every result. Runs are saved in PostgreSQL, so work resumes after a restart. Milestones M0 to M36 are in the repo as a local preview.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP" /> <a href="https://github.com/SalahHassani/costramesh"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 💳 <a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><b>Flowlet</b></a> &nbsp; <img src="https://img.shields.io/badge/In_progress-8957E5?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/QuantSingularity-5A32A3?style=flat-square" alt="QuantSingularity" />
-An <b>embedded finance platform</b> I am rebuilding at QuantSingularity around a double-entry ledger: payments with duplicate-request protection, refunds and reconciliation, fraud decisions that explain themselves, compliance cases, versioned workflows, signed webhooks and a 13-screen operator console for desktop and phone. It runs on sandbox payments, not real money. My work is on the <code>shassani</code> branch, not merged yet.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <a href="https://github.com/QuantSingularity/Flowlet/tree/shassani"><img src="https://img.shields.io/badge/My_branch-181717?style=flat-square&logo=github&logoColor=white" alt="My branch" /></a> <a href="https://github.com/QuantSingularity/Flowlet/commits/shassani?author=SalahHassani"><img src="https://img.shields.io/badge/My_commits-5A32A3?style=flat-square&logo=git&logoColor=white" alt="My commits" /></a>
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
