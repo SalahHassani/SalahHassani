@@ -45,6 +45,11 @@ Data-driven methods, statistical learning, machine learning and AI, with a focus
 **Focus areas**<br />
 <img src="https://img.shields.io/badge/Statistical_Learning-004659?style=flat-square" alt="Statistical Learning" /> <img src="https://img.shields.io/badge/Machine_Learning-004659?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Deep_Learning-004659?style=flat-square" alt="Deep Learning" /> <img src="https://img.shields.io/badge/Computer_Vision-004659?style=flat-square" alt="Computer Vision" /> <img src="https://img.shields.io/badge/Artificial_Intelligence-004659?style=flat-square" alt="Artificial Intelligence" />
 
+**Highlights**
+- 📄 Published a preprint on consciousness and complexity · [read it](https://doi.org/10.5281/zenodo.25845271)
+- 🥇 Won the TU Berlin ML Hackathon 2026 with [SkyVision](https://github.com/SalahHassani/SkyVision)
+- 🧬 Coursework: [predicting chemotherapy resistance](https://github.com/SalahHassani/chemoresistance-prediction) from DNA methylation data
+
 </td>
 <td width="50%" valign="top">
 
