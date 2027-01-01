@@ -216,7 +216,7 @@ Projects:
 
 ---
 
-## 📄 Research Papers, Articles & Thesis
+## 📚 Research, Publications & Thesis
 
 <table>
 <tr>
@@ -232,11 +232,19 @@ Projects:
 <td><a href="https://www.researchgate.net/publication/419419194_Web-Based_Automated_Comic_Generation_From_Text_Single_Character_Focus">ResearchGate</a></td>
 </tr>
 <tr>
+<td><b>Consistency in Image Generation</b> (comic generation with Stable Diffusion)<br /><sub>BSc thesis, Eötvös Loránd University, 2025</sub></td>
+<td><a href="https://www.researchgate.net/profile/Salah-Uddin-38">ResearchGate</a> · <a href="https://github.com/SalahHassani/THESIS_PROJECT">Code</a></td>
+</tr>
+<tr>
 <td><b>Consciousness Emerging from Complexity</b></td>
 <td><a href="https://doi.org/10.5281/zenodo.25845271">Zenodo (DOI)</a> · <a href="https://www.researchgate.net/publication/420167292_Consciousness_Emerging_from_Complexity">ResearchGate</a></td>
 </tr>
 <tr>
 <td><b>The Parallel Evolution of Intelligence</b></td>
+<td><i>Coming soon</i></td>
+</tr>
+<tr>
+<td><b>Research papers in progress at QuantSingularity</b></td>
 <td><i>Coming soon</i></td>
 </tr>
 </table>
@@ -516,11 +524,6 @@ _Updated automatically on 2026-12-31._
 </div>
 
 ---
-
-## 📚 Research & publications
-
-- **Consistency in Image Generation** (comic generation with Stable Diffusion), BSc thesis, Eötvös Loránd University, 2025 · [ResearchGate](https://www.researchgate.net/profile/Salah-Uddin-38) · [code](https://github.com/SalahHassani/THESIS_PROJECT)
-- Research papers in progress at **QuantSingularity**, coming soon
 
 ## 🏅 Honors & awards
 
