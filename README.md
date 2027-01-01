@@ -233,7 +233,7 @@ Projects:
 </tr>
 <tr>
 <td><b>Consciousness Emerging from Complexity</b></td>
-<td><i>Coming soon</i></td>
+<td><a href="https://doi.org/10.5281/zenodo.25845271">Zenodo (DOI)</a> · <a href="https://www.researchgate.net/publication/420167292_Consciousness_Emerging_from_Complexity">ResearchGate</a></td>
 </tr>
 <tr>
 <td><b>The Parallel Evolution of Intelligence</b></td>
