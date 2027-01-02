@@ -469,7 +469,7 @@ Full-stack quant trading platform with an ML research library. I moved it to rea
 | [**kaggle-ml-competitions**](https://github.com/SalahHassani/kaggle-ml-competitions) | Notebooks for Kaggle's Titanic, House Prices and Housing Prices competitions, from data exploration and feature engineering to tuned models. scikit-learn, XGBoost, LightGBM. | Jupyter Notebook | 2026-12-15 |
 | [**SkyVision**](https://github.com/SalahHassani/SkyVision) | Cloud-type classification from 180° all-sky camera images using an ensemble of pretrained vision models. Winning team project of the TU Berlin ML Hackathon 2026. PyTorch. | Jupyter Notebook | 2026-12-13 |
 
-_Updated automatically on 2027-01-01._
+_Updated automatically on 2027-01-02._
 <!-- RECENT_PROJECTS:END -->
 
 ---
